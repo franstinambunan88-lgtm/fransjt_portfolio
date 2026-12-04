@@ -1,0 +1,3439 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Frans J Tinambunan — Graphic Designer &amp; AI Filmmaking Portfolio</title>
+    <meta
+      name="description"
+      content="Personal portfolio of Frans J Tinambunan showcasing 35mm AI filmmaking, multi-angle character consistency, commercial brand identity, packaging, editorial books, and 8K print-ready apparel design."
+    />
+    <meta
+      property="og:title"
+      content="Frans J Tinambunan — Graphic Designer &amp; AI Filmmaking Portfolio"
+    />
+    <meta
+      property="og:description"
+      content="Personal portfolio of Frans J Tinambunan showcasing 35mm AI filmmaking, multi-angle character consistency, commercial brand identity, packaging, editorial books, and 8K print-ready apparel design."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <!-- Google Fonts: Bebas Neue, Oswald & Montserrat -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@400;500;600;700&family=Oswald:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Local Vite Tailwind fallback stylesheet (compiled during Vite build; ignored gracefully on standalone static hosting) -->
+    <link rel="stylesheet" href="/src/index.css" />
+
+    <!-- Tailwind CSS via CDN for standalone single-file Google Firebase Hosting portability -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      if (window.tailwind) {
+        window.tailwind.config = {
+          theme: {
+            extend: {
+              fontFamily: {
+                display: ['"Bebas Neue"', '"Oswald"', 'sans-serif'],
+                condensed: ['"Oswald"', '"Bebas Neue"', 'sans-serif'],
+                sans: ['"Montserrat"', 'system-ui', 'sans-serif'],
+              },
+              colors: {
+                cream: {
+                  50: '#FFFDF8',
+                  100: '#FBF7EE',
+                  200: '#F4ECDD',
+                  300: '#EAE0CC',
+                },
+                burgundy: {
+                  950: '#350408',
+                  900: '#4F060D',
+                  800: '#6B0912',
+                  700: '#7C0B16',
+                  600: '#9A0C10',
+                  500: '#B51218',
+                },
+                ivory: '#FAF3E8',
+                champagne: '#F5D6B3',
+              },
+            },
+          },
+        };
+      }
+    </script>
+
+    <style>
+      :root {
+        --cream-canvas: #f2eadc;
+        --cream-surface: #fbf7ee;
+        --cream-warm: #f5eedf;
+        --burgundy-main: #7c0b16;
+        --burgundy-deep: #4c060c;
+        --burgundy-bright: #9e0d12;
+        --champagne-accent: #f5d6b3;
+        --ink-dark: #1d1615;
+        --ink-muted: #524340;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        background-color: var(--cream-canvas);
+        background-image:
+          radial-gradient(ellipse 85% 45% at 15% 0%, rgba(255, 252, 245, 0.9), transparent 62%),
+          radial-gradient(ellipse 75% 40% at 88% 35%, rgba(124, 11, 22, 0.06), transparent 64%),
+          linear-gradient(180deg, #f6f0e4 0%, #efe6d6 55%, #ebe1cf 100%);
+        color: var(--ink-dark);
+        font-family: 'Montserrat', system-ui, -apple-system, sans-serif;
+        -webkit-font-smoothing: antialiased;
+        overflow-x: hidden;
+      }
+
+      .font-display {
+        font-family: 'Bebas Neue', 'Oswald', sans-serif;
+      }
+
+      .font-condensed {
+        font-family: 'Oswald', 'Bebas Neue', sans-serif;
+      }
+
+      /* =================================================================== */
+      /* CREAM PAPER PRESENTATION SLIDE SURFACE                              */
+      /* =================================================================== */
+      .slide-cream {
+        position: relative;
+        overflow: hidden;
+        border-radius: 1rem;
+        background:
+          radial-gradient(circle at 14% 12%, rgba(255, 255, 255, 0.85) 0%, transparent 48%),
+          radial-gradient(circle at 88% 92%, rgba(226, 212, 188, 0.42) 0%, transparent 52%),
+          linear-gradient(142deg, #fffdf8 0%, #fbf7ee 52%, #f4ecdc 100%);
+        border: 1px solid rgba(124, 11, 22, 0.14);
+        box-shadow:
+          inset 0 1px 0 rgba(255, 255, 255, 0.95),
+          0 20px 42px -18px rgba(72, 10, 16, 0.16),
+          0 6px 16px -8px rgba(72, 10, 16, 0.08);
+      }
+
+      .slide-cream::after {
+        content: '';
+        position: absolute;
+        inset: 0;
+        pointer-events: none;
+        z-index: 1;
+        opacity: 0.032;
+        background-image: radial-gradient(rgba(124, 11, 22, 0.65) 0.5px, transparent 0.5px);
+        background-size: 6px 6px;
+      }
+
+      /* =================================================================== */
+      /* DEEP BURGUNDY FEATURE SLIDE SURFACE (HERO, DIVIDER, CINEMA, FOOTER) */
+      /* =================================================================== */
+      .slide-burgundy {
+        position: relative;
+        overflow: hidden;
+        border-radius: 1rem;
+        background:
+          linear-gradient(124deg, rgba(255, 232, 212, 0.12) 0%, rgba(255, 255, 255, 0.025) 22%, transparent 46%),
+          linear-gradient(138deg, #980c12 0%, #6d0810 48%, #3c0409 100%);
+        border: 1px solid rgba(250, 243, 232, 0.18);
+        box-shadow:
+          inset 0 1px 0 rgba(250, 243, 232, 0.2),
+          0 24px 48px -16px rgba(68, 6, 12, 0.38),
+          0 8px 20px -8px rgba(68, 6, 12, 0.24);
+      }
+
+      .slide-burgundy::before {
+        content: '';
+        position: absolute;
+        inset: 0;
+        pointer-events: none;
+        z-index: 1;
+        background:
+          linear-gradient(
+            126deg,
+            transparent 6%,
+            rgba(255, 232, 212, 0.08) 17%,
+            rgba(255, 232, 212, 0.02) 26%,
+            transparent 35%,
+            rgba(245, 214, 179, 0.045) 54%,
+            transparent 66%
+          ),
+          radial-gradient(circle at 12% 10%, rgba(220, 48, 42, 0.2) 0%, transparent 48%);
+      }
+
+      .slide-content {
+        position: relative;
+        z-index: 2;
+      }
+
+      /* Hero Cover Slide Matching Uploaded Crimson Poster Edge-to-Edge */
+      .hero-poster-panel {
+        background: radial-gradient(circle at 50% 44%, #ad0e13 0%, #8e090d 56%, #680508 100%);
+      }
+
+      /* Interactive Project Slide Hover Elevation */
+      .slide-interactive {
+        cursor: pointer;
+        transition:
+          transform 200ms cubic-bezier(0.16, 1, 0.3, 1),
+          border-color 200ms ease,
+          box-shadow 200ms ease;
+      }
+
+      .slide-cream.slide-interactive:hover {
+        transform: translateY(-3px);
+        border-color: rgba(124, 11, 22, 0.42);
+        box-shadow:
+          inset 0 1px 0 rgba(255, 255, 255, 0.95),
+          0 26px 48px -16px rgba(92, 10, 18, 0.22),
+          0 0 0 1px rgba(124, 11, 22, 0.14);
+      }
+
+      .slide-burgundy.slide-interactive:hover {
+        transform: translateY(-3px);
+        border-color: rgba(245, 214, 179, 0.5);
+        box-shadow:
+          inset 0 1px 0 rgba(250, 243, 232, 0.28),
+          0 28px 54px -14px rgba(58, 4, 9, 0.52);
+      }
+
+      .slide-interactive:focus-visible {
+        outline: 2px solid var(--burgundy-main);
+        outline-offset: 3px;
+      }
+
+      /* Signature Vertical Inner Split-Line inside rounded display letters (O, U) */
+      .split-letter {
+        position: relative;
+        display: inline-block;
+      }
+
+      .split-letter::after {
+        content: '';
+        position: absolute;
+        left: 50%;
+        top: 17%;
+        bottom: 18%;
+        width: 1.5px;
+        transform: translateX(-50%);
+        background: linear-gradient(
+          180deg,
+          rgba(245, 214, 179, 0.96) 0%,
+          rgba(255, 250, 244, 0.96) 50%,
+          rgba(232, 168, 124, 0.92) 100%
+        );
+        border-radius: 1px;
+        pointer-events: none;
+      }
+
+      /* Burgundy version of inner split-line for light cream slides */
+      .split-letter-burgundy {
+        position: relative;
+        display: inline-block;
+      }
+
+      .split-letter-burgundy::after {
+        content: '';
+        position: absolute;
+        left: 50%;
+        top: 17%;
+        bottom: 18%;
+        width: 1.5px;
+        transform: translateX(-50%);
+        background: linear-gradient(
+          180deg,
+          rgba(124, 11, 22, 0.95) 0%,
+          rgba(181, 18, 24, 0.85) 50%,
+          rgba(124, 11, 22, 0.95) 100%
+        );
+        border-radius: 1px;
+        pointer-events: none;
+      }
+
+      /* Decorative Top/Bottom Rule Lines */
+      .framed-display-burgundy {
+        position: relative;
+        display: inline-block;
+        padding: 0.12em 0.06em 0.05em;
+      }
+
+      .framed-display-burgundy::before,
+      .framed-display-burgundy::after {
+        content: '';
+        position: absolute;
+        left: 0;
+        right: 0;
+        height: 2px;
+        background: linear-gradient(
+          90deg,
+          transparent 0%,
+          rgba(124, 11, 22, 0.78) 18%,
+          rgba(124, 11, 22, 0.95) 50%,
+          rgba(124, 11, 22, 0.78) 82%,
+          transparent 100%
+        );
+      }
+
+      .framed-display-burgundy::before {
+        top: 0;
+      }
+
+      .framed-display-burgundy::after {
+        bottom: 0;
+      }
+
+      .framed-display-cream {
+        position: relative;
+        display: inline-block;
+        padding: 0.12em 0.06em 0.05em;
+      }
+
+      .framed-display-cream::before,
+      .framed-display-cream::after {
+        content: '';
+        position: absolute;
+        left: 0;
+        right: 0;
+        height: 1.5px;
+        background: linear-gradient(
+          90deg,
+          transparent 0%,
+          rgba(250, 243, 232, 0.72) 18%,
+          rgba(245, 214, 179, 0.92) 50%,
+          rgba(250, 243, 232, 0.72) 82%,
+          transparent 100%
+        );
+      }
+
+      .framed-display-cream::before {
+        top: 0;
+      }
+
+      .framed-display-cream::after {
+        bottom: 0;
+      }
+
+      /* Architectural INTRODUCTION Heading (Matches Reference Image Typography) */
+      .intro-hero-title {
+        position: relative;
+        display: inline-flex;
+        align-items: center;
+        color: #7c0b16;
+        text-shadow: 0 4px 10px rgba(76, 6, 12, 0.22);
+      }
+
+      /* Interactive Backlink Icon Hover */
+      .backlink-icon {
+        transition: transform 180ms cubic-bezier(0.16, 1, 0.3, 1), box-shadow 180ms ease;
+      }
+
+      .backlink-icon:hover {
+        transform: translateY(-2px) scale(1.04);
+        box-shadow: 0 10px 20px -8px rgba(124, 11, 22, 0.35);
+      }
+
+      /* 3D Angled Book Cover Mockup Staging */
+      .book-stage {
+        perspective: 950px;
+      }
+
+      .book-3d {
+        position: relative;
+        transform-style: preserve-3d;
+        transform: rotateX(42deg) rotateY(-8deg) rotateZ(-28deg);
+        transition: transform 240ms cubic-bezier(0.16, 1, 0.3, 1);
+        box-shadow:
+          -6px 10px 0 rgba(255, 250, 244, 0.96),
+          -8px 12px 0 rgba(124, 11, 22, 0.85),
+          -18px 24px 24px rgba(72, 10, 16, 0.26);
+      }
+
+      .slide-interactive:hover .book-3d {
+        transform: rotateX(36deg) rotateY(-5deg) rotateZ(-24deg) translateY(-4px);
+      }
+
+      /* Editorial Open Book Spread Gutter Shadow */
+      .book-spread {
+        position: relative;
+        box-shadow: 0 12px 22px -10px rgba(72, 10, 16, 0.24);
+      }
+
+      .book-spread::after {
+        content: '';
+        position: absolute;
+        top: 0;
+        bottom: 0;
+        left: 50%;
+        width: 14px;
+        transform: translateX(-50%);
+        pointer-events: none;
+        background: linear-gradient(
+          90deg,
+          transparent 0%,
+          rgba(42, 6, 9, 0.28) 48%,
+          rgba(255, 255, 255, 0.22) 52%,
+          transparent 100%
+        );
+      }
+
+      /* Cylindrical Studio Podium for Jar Packaging (Burgundy Accent) */
+      .podium-cylinder {
+        background: linear-gradient(90deg, #47050b 0%, #7c0b16 34%, #9e0f1a 52%, #5e070f 84%, #3d0409 100%);
+        box-shadow:
+          inset 0 8px 18px rgba(250, 243, 232, 0.16),
+          0 18px 28px rgba(72, 10, 16, 0.28);
+      }
+
+      .podium-top {
+        background: radial-gradient(ellipse at 45% 40%, #b51520 0%, #7c0b16 60%, #4b060c 100%);
+        border: 1px solid rgba(250, 243, 232, 0.25);
+      }
+
+      /* Subtle Warm Spotlight Cone (Law Office Slide) */
+      .spotlight-cone-cream {
+        background: linear-gradient(
+          180deg,
+          rgba(124, 11, 22, 0.12) 0%,
+          rgba(124, 11, 22, 0.04) 44%,
+          transparent 100%
+        );
+        clip-path: polygon(44% 0%, 56% 0%, 92% 100%, 8% 100%);
+      }
+
+      /* Tabular numerals */
+      .tabular-nums {
+        font-variant-numeric: tabular-nums;
+      }
+
+      /* Custom Scrollbar */
+      ::-webkit-scrollbar {
+        width: 8px;
+        height: 8px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #efe6d6;
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #8f1622;
+        border-radius: 4px;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: #6b0912;
+      }
+
+      /* Modal & Toast Transitions */
+      .modal-backdrop {
+        transition: opacity 200ms ease;
+      }
+      .modal-card {
+        transition: transform 220ms cubic-bezier(0.16, 1, 0.3, 1), opacity 200ms ease;
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        html {
+          scroll-behavior: auto;
+        }
+        .slide-interactive,
+        .book-3d,
+        .backlink-icon,
+        .modal-backdrop,
+        .modal-card {
+          transition: none !important;
+          transform: none !important;
+        }
+      }
+    </style>
+  </head>
+
+  <body class="min-h-screen text-[#1D1615] selection:bg-[#7C0B16]/20 selection:text-[#5E060F]">
+    <!-- Minimal 3-Zone Top Navigation Bar (Cream & Burgundy) -->
+    <header
+      class="sticky top-0 z-40 border-b border-[#7C0B16]/15 bg-[#FBF7EE]/92 backdrop-blur-md"
+    >
+      <div
+        class="mx-auto flex h-14 max-w-[1400px] items-center justify-between gap-8 px-4 sm:px-6 lg:px-8"
+      >
+        <a
+          href="#top"
+          class="font-display text-xl tracking-[0.12em] text-[#7C0B16] whitespace-nowrap shrink-0 hover:text-[#4F060D] transition-colors"
+        >
+          FRANS J TINAMB<span class="split-letter-burgundy">U</span>NAN
+        </a>
+
+        <nav
+          aria-label="Primary"
+          class="hidden md:flex items-center gap-7 text-xs font-semibold uppercase tracking-[0.18em] text-[#524340]"
+        >
+          <a
+            href="#section-introduction"
+            class="whitespace-nowrap shrink-0 py-1 hover:text-[#7C0B16] transition-colors"
+            >Introduction</a
+          >
+          <a
+            href="#section-illustration"
+            class="whitespace-nowrap shrink-0 py-1 hover:text-[#7C0B16] transition-colors"
+            >Selected Works</a
+          >
+          <a
+            href="#section-ai-filmmaking"
+            class="whitespace-nowrap shrink-0 py-1 hover:text-[#7C0B16] transition-colors"
+            >AI Filmmaking</a
+          >
+          <a
+            href="#section-law-office"
+            class="whitespace-nowrap shrink-0 py-1 hover:text-[#7C0B16] transition-colors"
+            >Clients</a
+          >
+          <a
+            href="#section-contact"
+            class="whitespace-nowrap shrink-0 py-1 hover:text-[#7C0B16] transition-colors"
+            >Contact</a
+          >
+        </nav>
+
+        <div class="shrink-0">
+          <button
+            type="button"
+            data-copy-email
+            class="inline-flex items-center gap-2 rounded-lg bg-[#7C0B16] px-4 py-2 text-xs font-semibold uppercase tracking-[0.16em] text-[#FBF7EE] whitespace-nowrap shrink-0 hover:bg-[#5E060F] transition-colors cursor-pointer shadow-sm"
+          >
+            <span>Copy Email</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Presentation Board Container -->
+    <main
+      id="top"
+      class="mx-auto max-w-[1400px] px-4 py-6 sm:px-6 lg:px-8 lg:py-8 space-y-6"
+    >
+      <!-- =================================================================== -->
+      <!-- PAGE 1: FULL-WIDTH HERO COVER SLIDE                                 -->
+      <!-- =================================================================== -->
+      <section id="section-hero" aria-label="Portfolio Cover">
+        <article
+          class="slide-burgundy hero-poster-panel flex flex-col justify-between overflow-hidden"
+        >
+          <div
+            class="slide-content relative flex items-center justify-center overflow-hidden min-h-[360px] sm:min-h-[480px] lg:min-h-[560px]"
+          >
+            <h1 class="sr-only">
+              Portfolio — Frans J Tinambunan — AI Filmmaking &amp; Graphic Designer
+            </h1>
+
+            <img
+              src="/assets/home-hero.png"
+              alt="Frans J Tinambunan Portfolio — AI Filmmaking & Graphic Designer 3D Character Hero Cover"
+              referrerpolicy="no-referrer"
+              class="w-full max-h-[680px] object-contain object-center select-none"
+              onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='https://placehold.co/1200x880/960A0E/FAF3E8?text=PORTFOLIO+%7C+AI+FILMMAKING+%26+GRAPHIC+DESIGNER';}"
+            />
+
+            <div
+              class="pointer-events-none absolute inset-x-0 top-0 h-12 bg-gradient-to-b from-[#3B0407]/40 to-transparent"
+            ></div>
+            <div
+              class="pointer-events-none absolute inset-x-0 bottom-0 h-16 bg-gradient-to-t from-[#2B0305]/80 via-[#2B0305]/20 to-transparent"
+            ></div>
+          </div>
+
+          <!-- Creator Attribution Footer Strip -->
+          <div
+            class="slide-content px-6 sm:px-8 py-3.5 bg-[#2E0306]/92 border-t border-[#FAF3E8]/14 flex flex-wrap items-center justify-between gap-3 text-xs text-[#E6CBC4]"
+          >
+            <div class="flex flex-wrap items-center gap-2.5 sm:gap-3">
+              <span class="font-semibold tracking-[0.14em] uppercase text-[#FAF3E8]"
+                >Frans J Tinambunan</span
+              >
+              <span aria-hidden="true" class="text-[#F5D6B3]/70">·</span>
+              <span>AI Filmmaking, Visual Identity &amp; 8K Commercial Print</span>
+            </div>
+            <div class="flex flex-wrap items-center gap-5">
+              <a
+                href="#section-introduction"
+                class="inline-flex items-center gap-1.5 text-[11px] font-semibold uppercase tracking-[0.2em] text-[#E6CBC4] hover:text-white transition-colors whitespace-nowrap"
+              >
+                <span>Introduction</span>
+                <span aria-hidden="true">&darr;</span>
+              </a>
+              <a
+                href="#section-ai-filmmaking"
+                class="inline-flex items-center gap-1.5 text-[11px] font-semibold uppercase tracking-[0.2em] text-[#F5D6B3] hover:text-white transition-colors whitespace-nowrap"
+              >
+                <span>Watch Showreel</span>
+                <span aria-hidden="true">&rarr;</span>
+              </a>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <!-- =================================================================== -->
+      <!-- PAGE 2: FULL-WIDTH WIDESCREEN INTRODUCTION SLIDE                    -->
+      <!-- =================================================================== -->
+      <section id="section-introduction" aria-label="Introduction" class="scroll-mt-20">
+        <article class="slide-cream p-6 sm:p-10 lg:p-12">
+          <!-- Main 12-Column Widescreen Grid Mirroring Reference Image -->
+          <div class="slide-content grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-start">
+            <!-- =============================================================== -->
+            <!-- LEFT COLUMN (4 Cols): TRANSPARENT PORTRAIT + BURGUNDY BAND + BIO -->
+            <!-- =============================================================== -->
+            <div class="lg:col-span-4 flex flex-col">
+              <!-- Transparent Cutout Portrait with Horizontal Burgundy Ribbon Extending Left -->
+              <div class="relative -ml-6 sm:-ml-10 lg:-ml-12 pl-6 sm:pl-10 lg:pl-12 pr-5 pt-2 pb-0">
+                <!-- Deep Burgundy Architectural Backing Ribbon -->
+                <div
+                  aria-hidden="true"
+                  class="absolute left-0 right-1 top-[28%] bottom-0 rounded-r-2xl bg-[#7C0B16] shadow-md"
+                ></div>
+
+                <!-- Transparent Cutout Portrait Container (No Opaque Box Background) -->
+                <div
+                  class="relative z-10 aspect-[3/4] w-full max-w-[310px] mx-auto lg:mx-0 bg-transparent overflow-visible flex items-end justify-center"
+                >
+                  <img
+                    src="/assets/intro-profile.png"
+                    alt="Portrait of Frans J Tinambunan"
+                    referrerpolicy="no-referrer"
+                    class="w-full h-full object-contain object-bottom select-none drop-shadow-[0_12px_20px_rgba(48,4,8,0.28)]"
+                    onerror="this.classList.add('hidden'); document.getElementById('introPortraitPlaceholder').classList.remove('hidden');"
+                  />
+                  <!-- Clean Fallback Illustration Before Photo Upload -->
+                  <div
+                    id="introPortraitPlaceholder"
+                    class="hidden w-full h-full relative rounded-2xl overflow-hidden border border-[#7C0B16]/15 bg-gradient-to-b from-[#BCE4FA] via-[#CBEBFC] to-[#D8F0FD] flex flex-col items-center justify-end shadow-xl"
+                  >
+                    <svg class="w-full h-full" viewBox="0 0 300 400" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Portrait placeholder for Frans J Tinambunan">
+                      <rect width="300" height="400" fill="#C2E6FA" />
+                      <path d="M104 118C104 103 116 91 131 91C137 78 151 70 166 73C182 76 193 89 194 105C205 107 213 116 213 128C213 141 202 151 189 151H116C109 151 104 146 104 139V118Z" fill="#FFFFFF" />
+                      <path d="M0 296C65 270 142 276 218 308C252 322 278 320 300 314V400H0V296Z" fill="#A5C93B" />
+                      <path d="M0 326C86 300 185 316 300 352V400H0V326Z" fill="#7EA514" />
+                    </svg>
+                    <span class="absolute bottom-3 left-3 rounded bg-[#7C0B16]/90 px-2.5 py-1 text-[10px] font-semibold tracking-[0.06em] text-[#FBF7EE]">
+                      /assets/intro-profile.png
+                    </span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Name, Discipline Roles, Burgundy Dash & Bio -->
+              <div class="mt-5 max-w-[310px] mx-auto lg:mx-0">
+                <h3 class="font-display text-4xl sm:text-[42px] tracking-[0.04em] text-[#7C0B16] leading-none">
+                  FRANS J TINAMBUNAN
+                </h3>
+
+                <div
+                  class="mt-1.5 flex items-center justify-between gap-3 text-[11px] font-bold uppercase tracking-[0.2em] text-[#1D1615]"
+                >
+                  <span class="whitespace-nowrap">Ai FILMMAKER</span>
+                  <span class="whitespace-nowrap">GRAPHIC DESIGNER</span>
+                </div>
+
+                <!-- Short Solid Burgundy Accent Dash -->
+                <div class="mt-2.5 h-[3.5px] w-8 bg-[#7C0B16] rounded-full"></div>
+
+                <p class="mt-3.5 text-[13px] leading-[1.65] text-[#241B1A]">
+                  I'm a creative professional who loves turning ideas into compelling visuals,
+                  combining the power of AI Filmmaking and graphic design.
+                </p>
+              </div>
+            </div>
+
+            <!-- =============================================================== -->
+            <!-- RIGHT 8 COLUMNS: ARCHITECTURAL "INTRODUCTION" + 2 DETAIL COLS   -->
+            <!-- =============================================================== -->
+            <div class="lg:col-span-8 flex flex-col">
+              <!-- Uploaded Transparent Architectural INTRODUCTION Wordmark (Responsive) -->
+              <div class="mb-6 sm:mb-8 lg:mb-10">
+                <h2 class="sr-only">Introduction</h2>
+                <div class="w-full max-w-[280px] sm:max-w-[380px] md:max-w-[460px] lg:max-w-[520px] xl:max-w-[560px]">
+                  <img
+                    src="/assets/intro-title.svg"
+                    alt="INTRODUCTION"
+                    referrerpolicy="no-referrer"
+                    class="w-full h-auto block select-none drop-shadow-[0_4px_10px_rgba(76,6,12,0.2)]"
+                    onerror="this.classList.add('hidden');this.nextElementSibling.classList.remove('hidden');"
+                  />
+                  <p
+                    aria-hidden="true"
+                    class="hidden font-display text-5xl sm:text-6xl lg:text-7xl tracking-[0.08em] text-[#7C0B16] leading-none"
+                  >
+                    INTR<span class="split-letter-burgundy">O</span>D<span class="split-letter-burgundy">U</span>CTI<span class="split-letter-burgundy">O</span>N
+                  </p>
+                </div>
+              </div>
+
+              <!-- 2-Column Content Split: Left (Contact/Education/Stack) + Right (Experience Timeline) -->
+              <div class="grid grid-cols-1 md:grid-cols-12 gap-8 lg:gap-10">
+                <!-- MIDDLE INFO COLUMN (6 Cols): CONTACT, EDUCATION, CORE WORKFLOW & TOOL STACK -->
+                <div class="md:col-span-6 space-y-8">
+                  <!-- 1. CONTACT -->
+                  <div class="flex items-start gap-4">
+                    <div
+                      class="w-12 h-12 rounded-full bg-[#7C0B16] text-[#FBF7EE] flex items-center justify-center shrink-0 shadow-md"
+                    >
+                      <svg class="w-6 h-6" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                        <path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z" />
+                      </svg>
+                    </div>
+                    <div class="min-w-0 flex-1">
+                      <h3 class="font-display text-3xl tracking-[0.07em] text-[#7C0B16] leading-none">
+                        CONTACT
+                      </h3>
+
+                      <div class="mt-3 space-y-2 text-[13px] text-[#241B1A]">
+                        <!-- Email Backlink -->
+                        <a
+                          id="introEmailLink"
+                          href="mailto:frans.tinambunan88@gmail.com"
+                          class="group flex items-center gap-2.5 hover:text-[#7C0B16] transition-colors break-all"
+                        >
+                          <span class="w-5 h-5 rounded-full bg-[#7C0B16] text-[#FBF7EE] inline-flex items-center justify-center shrink-0">
+                            <svg class="w-3 h-3" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                              <path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z" />
+                            </svg>
+                          </span>
+                          <span id="introEmailText" class="font-medium">frans.tinambunan88@gmail.com</span>
+                        </a>
+
+                        <!-- Phone / WhatsApp Backlink -->
+                        <a
+                          id="introPhoneLink"
+                          href="https://wa.me/6285219579300"
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          class="group flex items-center gap-2.5 hover:text-[#7C0B16] transition-colors"
+                        >
+                          <span class="w-5 h-5 rounded-full bg-[#7C0B16] text-[#FBF7EE] inline-flex items-center justify-center shrink-0">
+                            <svg class="w-3 h-3" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                              <path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.61 21 3 13.39 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.57 3.58a1 1 0 0 1-.25 1.01l-2.2 2.2z" />
+                            </svg>
+                          </span>
+                          <span id="introPhoneText" class="font-medium tabular-nums">+62 852 1957 9300</span>
+                        </a>
+                      </div>
+
+                      <!-- Social Media Backlink Icons (Instagram, TikTok, LinkedIn — Dummy Backlinks Ready to Swap) -->
+                      <div class="mt-3.5 flex items-center gap-3">
+                        <a
+                          id="introSocialInstagram"
+                          href="https://www.instagram.com/fransjtinambunan"
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          title="Instagram (Backlink)"
+                          aria-label="Instagram profile"
+                          class="backlink-icon inline-flex w-9 h-9 rounded-lg items-center justify-center shadow-sm"
+                          style="background: radial-gradient(circle at 30% 107%, #fdf497 0%, #fdf497 5%, #fd5949 45%, #d6249f 60%, #285AEB 90%);"
+                        >
+                          <svg class="w-5 h-5 text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <rect x="2.5" y="2.5" width="19" height="19" rx="5"></rect>
+                            <circle cx="12" cy="12" r="4.2"></circle>
+                            <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"></circle>
+                          </svg>
+                        </a>
+
+                        <a
+                          id="introSocialTiktok"
+                          href="https://www.tiktok.com/@fransjtinambunan"
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          title="TikTok (Backlink)"
+                          aria-label="TikTok profile"
+                          class="backlink-icon inline-flex w-9 h-9 rounded-lg bg-[#09090B] items-center justify-center shadow-sm"
+                        >
+                          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                            <path d="M16.6 5.82A4.3 4.3 0 0 1 15.54 3h-3.09v12.4a2.59 2.59 0 1 1-2.59-2.59c.27 0 .53.04.77.12V9.77a5.68 5.68 0 1 0 4.91 5.63V9.13a7.35 7.35 0 0 0 4.3 1.38V7.42a4.3 4.3 0 0 1-3.24-1.6Z" fill="#25F4EE" transform="translate(-0.7,-0.5)" />
+                            <path d="M16.6 5.82A4.3 4.3 0 0 1 15.54 3h-3.09v12.4a2.59 2.59 0 1 1-2.59-2.59c.27 0 .53.04.77.12V9.77a5.68 5.68 0 1 0 4.91 5.63V9.13a7.35 7.35 0 0 0 4.3 1.38V7.42a4.3 4.3 0 0 1-3.24-1.6Z" fill="#FE2C55" transform="translate(0.7,0.5)" />
+                            <path d="M16.6 5.82A4.3 4.3 0 0 1 15.54 3h-3.09v12.4a2.59 2.59 0 1 1-2.59-2.59c.27 0 .53.04.77.12V9.77a5.68 5.68 0 1 0 4.91 5.63V9.13a7.35 7.35 0 0 0 4.3 1.38V7.42a4.3 4.3 0 0 1-3.24-1.6Z" fill="#FFFFFF" />
+                          </svg>
+                        </a>
+
+                        <a
+                          id="introSocialLinkedin"
+                          href="https://www.linkedin.com/in/fransjtinambunan"
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          title="LinkedIn (Backlink)"
+                          aria-label="LinkedIn profile"
+                          class="backlink-icon inline-flex w-9 h-9 rounded-lg bg-[#0A66C2] items-center justify-center shadow-sm"
+                        >
+                          <svg class="w-5 h-5 text-white" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                            <path d="M6.94 8.5H3.56V19.5H6.94V8.5ZM5.25 3.5A2 2 0 1 0 5.25 7.5A2 2 0 1 0 5.25 3.5ZM20.44 13.02C20.44 9.88 18.76 8.22 16.22 8.22C14.43 8.22 13.48 9.21 13.02 9.93V8.5H9.65C9.7 9.45 9.65 19.5 9.65 19.5H13.02V13.36C13.02 13.02 13.05 12.69 13.15 12.45C13.42 11.78 14.03 11.09 15.07 11.09C16.41 11.09 17.07 12.11 17.07 13.61V19.5H20.44V13.02Z" />
+                          </svg>
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- 2. EDUCATION -->
+                  <div class="flex items-start gap-4">
+                    <div
+                      class="w-12 h-12 rounded-full bg-[#7C0B16] text-[#FBF7EE] flex items-center justify-center shrink-0 shadow-md"
+                    >
+                      <svg class="w-6 h-6" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                        <path d="M12 3 1 9l11 6 9-4.91V17h2V9L12 3zm-7 9.18V16l7 3.82L19 16v-3.82L12 16l-7-3.82z" />
+                      </svg>
+                    </div>
+                    <div class="min-w-0 flex-1">
+                      <h3 class="font-display text-3xl tracking-[0.07em] text-[#7C0B16] leading-none">
+                        EDUCATION
+                      </h3>
+                      <p class="mt-2.5 text-[13px] font-semibold text-[#1D1615] leading-snug">
+                        Bachelor of English Department
+                      </p>
+                      <p class="mt-0.5 text-[13px] text-[#453835] leading-snug">
+                        Sultan Ageng Tirtayasa University
+                      </p>
+                    </div>
+                  </div>
+
+                  <!-- 3. CORE WORKFLOW & TOOL STACK (With Clickable Backlink Icons) -->
+                  <div class="flex items-start gap-4">
+                    <div
+                      class="w-12 h-12 rounded-full bg-[#7C0B16] text-[#FBF7EE] flex items-center justify-center shrink-0 shadow-md"
+                    >
+                      <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                        <line x1="8" y1="21" x2="16" y2="21"></line>
+                        <line x1="12" y1="17" x2="12" y2="21"></line>
+                      </svg>
+                    </div>
+                    <div class="min-w-0 flex-1">
+                      <h3 class="font-display text-2xl sm:text-[28px] tracking-[0.06em] text-[#7C0B16] leading-none">
+                        CORE WORKFLOW &amp; TOOL STACK
+                      </h3>
+
+                      <!-- Tool Stack Icons (Clickable Backlinks with Dummy URLs Ready to Swap) -->
+                      <div class="mt-3.5 flex flex-wrap items-center gap-3">
+                        <!-- Adobe Photoshop -->
+                        <a
+                          id="toolLinkPhotoshop"
+                          href="https://www.behance.net/fransjtinambunan?tool=photoshop"
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          title="Adobe Photoshop Works (Backlink)"
+                          aria-label="Adobe Photoshop portfolio backlink"
+                          class="backlink-icon inline-flex w-11 h-11 rounded-xl bg-[#001E36] border border-[#31A8FF]/30 items-center justify-center shadow-sm"
+                        >
+                          <span class="font-sans text-[17px] font-bold tracking-tight text-[#31A8FF]">Ps</span>
+                        </a>
+
+                        <!-- Adobe Illustrator -->
+                        <a
+                          id="toolLinkIllustrator"
+                          href="https://www.behance.net/fransjtinambunan?tool=illustrator"
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          title="Adobe Illustrator Works (Backlink)"
+                          aria-label="Adobe Illustrator portfolio backlink"
+                          class="backlink-icon inline-flex w-11 h-11 rounded-xl bg-[#330000] border border-[#FF9A00]/30 items-center justify-center shadow-sm"
+                        >
+                          <span class="font-sans text-[17px] font-bold tracking-tight text-[#FF9A00]">Ai</span>
+                        </a>
+
+                        <!-- Canva -->
+                        <a
+                          id="toolLinkCanva"
+                          href="https://www.behance.net/fransjtinambunan?tool=canva"
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          title="Canva Templates & Visuals (Backlink)"
+                          aria-label="Canva portfolio backlink"
+                          class="backlink-icon inline-flex w-11 h-11 rounded-xl items-center justify-center shadow-sm"
+                          style="background: linear-gradient(135deg, #00C4CC 0%, #3E8CEB 52%, #7D2AE8 100%);"
+                        >
+                          <span class="font-sans text-[11px] font-bold italic tracking-tight text-white">Canva</span>
+                        </a>
+
+                        <!-- Google Flow / AI Cinema Suite -->
+                        <a
+                          id="toolLinkGoogleFlow"
+                          href="https://www.youtube.com/@fransjtinambunan?tool=google-flow"
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          title="Google Flow AI Filmmaking (Backlink)"
+                          aria-label="Google Flow AI Filmmaking backlink"
+                          class="backlink-icon inline-flex w-11 h-11 rounded-xl bg-[#0D0E12] border border-white/15 items-center justify-center shadow-sm"
+                        >
+                          <svg class="w-7 h-7" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+                            <defs>
+                              <linearGradient id="flowRibbonA" x1="4" y1="6" x2="24" y2="22" gradientUnits="userSpaceOnUse">
+                                <stop offset="0%" stop-color="#FFFFFF" />
+                                <stop offset="55%" stop-color="#F5D6B3" />
+                                <stop offset="100%" stop-color="#E67E22" />
+                              </linearGradient>
+                              <linearGradient id="flowRibbonB" x1="6" y1="22" x2="22" y2="6" gradientUnits="userSpaceOnUse">
+                                <stop offset="0%" stop-color="#2DD4BF" />
+                                <stop offset="100%" stop-color="#38BDF8" />
+                              </linearGradient>
+                            </defs>
+                            <rect x="4" y="6" width="16" height="16" rx="3.5" fill="url(#flowRibbonA)" />
+                            <path d="M18 8.5L24 14L18 19.5V8.5Z" fill="url(#flowRibbonB)" opacity="0.92" />
+                          </svg>
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- RIGHT EXPERIENCE TIMELINE COLUMN (6 Cols) -->
+                <div class="md:col-span-6 flex flex-col justify-between">
+                  <div>
+                    <!-- Experience Header -->
+                    <div class="flex items-center gap-4">
+                      <div
+                        class="w-12 h-12 rounded-full bg-[#7C0B16] text-[#FBF7EE] flex items-center justify-center shrink-0 shadow-md"
+                      >
+                        <svg class="w-6 h-6" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                          <path d="M10 4h4a2 2 0 0 1 2 2v1h4a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2h4V6a2 2 0 0 1 2-2zm4 3V6h-4v1h4zm-9 6v2h2v-2H5zm12 0v2h2v-2h-2z" />
+                        </svg>
+                      </div>
+                      <h3 class="font-display text-3xl tracking-[0.07em] text-[#7C0B16] leading-none">
+                        EXPERIENCE
+                      </h3>
+                    </div>
+
+                    <!-- Vertical Burgundy Timeline -->
+                    <div class="relative mt-5 ml-6 pl-7 pb-2">
+                      <!-- Continuous Burgundy Vertical Stem -->
+                      <div
+                        aria-hidden="true"
+                        class="absolute left-0 top-1.5 bottom-1.5 w-[2.5px] bg-[#7C0B16]"
+                      ></div>
+
+                      <!-- Timeline Entry 1: GSA Law Office -->
+                      <div class="relative pb-6">
+                        <span
+                          aria-hidden="true"
+                          class="absolute -left-[33.5px] top-1.5 h-3.5 w-3.5 rounded-full bg-[#7C0B16] ring-4 ring-[#FBF7EE]"
+                        ></span>
+                        <h4 class="text-sm font-bold text-[#7C0B16] leading-snug">
+                          Graphic Designer - GSA Law Office
+                        </h4>
+                        <p class="mt-0.5 text-xs font-bold text-[#7C0B16]/90 tabular-nums">
+                          Jan - Nov 2026
+                        </p>
+                        <p class="mt-2 text-[12px] leading-[1.6] text-[#241B1A]">
+                          Responsible for shaping and maintaining the Law Firm's visual identity
+                          with a clean, authoritative, and professional corporate aesthetic. This
+                          role encompasses designing corporate logos, book covers for legal
+                          publications, and realistic 2D/3D presentation mockups. Additionally, the
+                          Graphic Designer manages the layout and typesetting of formal legal
+                          documents, event documentation, and cohesive social media feed grids to
+                          ensure clear and consistent communication.
+                        </p>
+                      </div>
+
+                      <!-- Timeline Entry 2: Media Digital -->
+                      <div class="relative pb-4">
+                        <span
+                          aria-hidden="true"
+                          class="absolute -left-[33.5px] top-1.5 h-3.5 w-3.5 rounded-full bg-[#7C0B16] ring-4 ring-[#FBF7EE]"
+                        ></span>
+                        <h4 class="text-sm font-bold text-[#7C0B16] leading-snug">
+                          Graphic Designer - Media Digital
+                        </h4>
+                        <p class="mt-0.5 text-xs font-bold text-[#7C0B16]/90 tabular-nums">
+                          2025 - 2026
+                        </p>
+                        <p class="mt-1.5 text-[12px] leading-[1.6] text-[#241B1A]">
+                          Design brand assets and visual content for UMKM.
+                        </p>
+                      </div>
+
+                      <!-- Terminal Bottom Burgundy Dot -->
+                      <span
+                        aria-hidden="true"
+                        class="absolute -left-[5.5px] bottom-0 h-3.5 w-3.5 rounded-full bg-[#7C0B16]"
+                      ></span>
+                    </div>
+                  </div>
+
+                  <!-- "View Full Experience" Pill Button (Triggers Full Career Dossier Modal) -->
+                  <div class="mt-5 ml-6 pl-7">
+                    <button
+                      type="button"
+                      id="openFullExperienceBtn"
+                      class="inline-flex items-center gap-2 rounded-full border-2 border-[#7C0B16] bg-transparent px-6 py-2 font-display text-xl tracking-[0.07em] text-[#7C0B16] hover:bg-[#7C0B16] hover:text-[#FBF7EE] transition-colors cursor-pointer whitespace-nowrap"
+                    >
+                      <span>View Full Experience</span>
+                      <span aria-hidden="true" class="text-base leading-none">&rarr;</span>
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <!-- =================================================================== -->
+      <!-- PAGE 3: FULL-WIDTH WIDESCREEN CONTENT INDEX SLIDE (01–05)           -->
+      <!-- =================================================================== -->
+      <section id="section-content" aria-label="Table of Contents" class="scroll-mt-20">
+        <article class="slide-cream p-6 sm:p-8 lg:p-10">
+          <div
+            class="slide-content flex flex-col md:flex-row md:items-end justify-between gap-4 pb-6 border-b border-[#7C0B16]/14"
+          >
+            <div>
+              <p class="text-[10px] font-bold uppercase tracking-[0.26em] text-[#7C0B16]">
+                Portfolio Navigation
+              </p>
+              <h2
+                class="mt-2 framed-display-burgundy font-display text-4xl sm:text-5xl lg:text-6xl tracking-[0.1em] text-[#7C0B16] leading-none"
+              >
+                C<span class="split-letter-burgundy">O</span>NTENT
+              </h2>
+            </div>
+            <p class="text-xs sm:text-[13px] leading-relaxed text-[#524340] max-w-md">
+              Jump directly to core graphic design disciplines, generative 35mm AI filmmaking, or
+              commercial client case studies.
+            </p>
+          </div>
+
+          <nav
+            aria-label="Portfolio sections index"
+            class="slide-content mt-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4"
+          >
+            <a
+              href="#section-illustration"
+              class="group rounded-xl border border-[#7C0B16]/14 bg-[#FFFDF8]/70 hover:bg-[#FFFDF8] hover:border-[#7C0B16]/40 p-4 sm:p-5 flex flex-col justify-between transition-all shadow-xs"
+            >
+              <div class="flex items-center justify-between gap-3">
+                <span class="font-display text-4xl sm:text-5xl tracking-[0.06em] text-[#7C0B16] tabular-nums leading-none"
+                  >01</span
+                >
+                <span class="h-[2.5px] w-8 bg-[#7C0B16]/35 group-hover:w-12 group-hover:bg-[#7C0B16] transition-all"></span>
+              </div>
+              <div class="mt-4">
+                <span class="block text-xs font-bold uppercase tracking-[0.16em] text-[#1D1615] group-hover:text-[#7C0B16] transition-colors"
+                  >Illustration</span
+                >
+                <span class="mt-1 block text-[11px] text-[#6B5A56]">8K Character Turnarounds</span>
+              </div>
+            </a>
+
+            <a
+              href="#section-typography"
+              class="group rounded-xl border border-[#7C0B16]/14 bg-[#FFFDF8]/70 hover:bg-[#FFFDF8] hover:border-[#7C0B16]/40 p-4 sm:p-5 flex flex-col justify-between transition-all shadow-xs"
+            >
+              <div class="flex items-center justify-between gap-3">
+                <span class="font-display text-4xl sm:text-5xl tracking-[0.06em] text-[#7C0B16] tabular-nums leading-none"
+                  >02</span
+                >
+                <span class="h-[2.5px] w-8 bg-[#7C0B16]/35 group-hover:w-12 group-hover:bg-[#7C0B16] transition-all"></span>
+              </div>
+              <div class="mt-4">
+                <span class="block text-xs font-bold uppercase tracking-[0.16em] text-[#1D1615] group-hover:text-[#7C0B16] transition-colors"
+                  >Typography</span
+                >
+                <span class="mt-1 block text-[11px] text-[#6B5A56]">Film Titles &amp; Posters</span>
+              </div>
+            </a>
+
+            <a
+              href="#section-book-cover"
+              class="group rounded-xl border border-[#7C0B16]/14 bg-[#FFFDF8]/70 hover:bg-[#FFFDF8] hover:border-[#7C0B16]/40 p-4 sm:p-5 flex flex-col justify-between transition-all shadow-xs"
+            >
+              <div class="flex items-center justify-between gap-3">
+                <span class="font-display text-4xl sm:text-5xl tracking-[0.06em] text-[#7C0B16] tabular-nums leading-none"
+                  >03</span
+                >
+                <span class="h-[2.5px] w-8 bg-[#7C0B16]/35 group-hover:w-12 group-hover:bg-[#7C0B16] transition-all"></span>
+              </div>
+              <div class="mt-4">
+                <span class="block text-xs font-bold uppercase tracking-[0.16em] text-[#1D1615] group-hover:text-[#7C0B16] transition-colors"
+                  >Book Cover</span
+                >
+                <span class="mt-1 block text-[11px] text-[#6B5A56]">3D Story Bibles &amp; Print</span>
+              </div>
+            </a>
+
+            <a
+              href="#section-digital-imaging"
+              class="group rounded-xl border border-[#7C0B16]/14 bg-[#FFFDF8]/70 hover:bg-[#FFFDF8] hover:border-[#7C0B16]/40 p-4 sm:p-5 flex flex-col justify-between transition-all shadow-xs"
+            >
+              <div class="flex items-center justify-between gap-3">
+                <span class="font-display text-4xl sm:text-5xl tracking-[0.06em] text-[#7C0B16] tabular-nums leading-none"
+                  >04</span
+                >
+                <span class="h-[2.5px] w-8 bg-[#7C0B16]/35 group-hover:w-12 group-hover:bg-[#7C0B16] transition-all"></span>
+              </div>
+              <div class="mt-4">
+                <span class="block text-xs font-bold uppercase tracking-[0.16em] text-[#1D1615] group-hover:text-[#7C0B16] transition-colors"
+                  >Digital Imaging</span
+                >
+                <span class="mt-1 block text-[11px] text-[#6B5A56]">Compositing &amp; 35mm Grade</span>
+              </div>
+            </a>
+
+            <a
+              href="#section-other-projects"
+              class="group rounded-xl border border-[#7C0B16]/14 bg-[#FFFDF8]/70 hover:bg-[#FFFDF8] hover:border-[#7C0B16]/40 p-4 sm:p-5 flex flex-col justify-between transition-all shadow-xs"
+            >
+              <div class="flex items-center justify-between gap-3">
+                <span class="font-display text-4xl sm:text-5xl tracking-[0.06em] text-[#7C0B16] tabular-nums leading-none"
+                  >05</span
+                >
+                <span class="h-[2.5px] w-8 bg-[#7C0B16]/35 group-hover:w-12 group-hover:bg-[#7C0B16] transition-all"></span>
+              </div>
+              <div class="mt-4">
+                <span class="block text-xs font-bold uppercase tracking-[0.16em] text-[#1D1615] group-hover:text-[#7C0B16] transition-colors"
+                  >Other Projects</span
+                >
+                <span class="mt-1 block text-[11px] text-[#6B5A56]">AI Film &amp; Client Works</span>
+              </div>
+            </a>
+          </nav>
+        </article>
+      </section>
+
+      <!-- =================================================================== -->
+      <!-- ROW 3: 3-COLUMN GRID — ILLUSTRATION | TYPOGRAPHY | BOOK COVER       -->
+      <!-- =================================================================== -->
+      <section
+        aria-label="Core Graphic Design Disciplines"
+        class="grid grid-cols-1 lg:grid-cols-3 gap-5 items-stretch"
+      >
+        <!-- SLOT 01: ILLUSTRATION (8-Panel Colorful Character Turnaround Grid) -->
+        <article
+          id="section-illustration"
+          role="button"
+          tabindex="0"
+          data-project-id="illustration"
+          class="slide-cream slide-interactive p-5 sm:p-6 flex flex-col justify-between scroll-mt-20"
+        >
+          <div class="slide-content">
+            <div class="grid grid-cols-4 gap-1.5 rounded-lg overflow-hidden bg-[#EFE6D6] p-1.5 border border-[#7C0B16]/12">
+              <div class="relative aspect-square overflow-hidden rounded bg-[#F7E9DB]">
+                <img
+                  src="/assets/illustration-1.jpg"
+                  alt="Lixa 8K Front Turnaround Character Sheet"
+                  referrerpolicy="no-referrer"
+                  class="w-full h-full object-cover"
+                  onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='https://placehold.co/320x320/F5E6D3/7C0B16?text=Lixa+Front';}else{this.style.opacity='0';}"
+                />
+              </div>
+              <div class="relative aspect-square overflow-hidden rounded bg-[#7C0B16]">
+                <img
+                  src="/assets/illustration-2.jpg"
+                  alt="Lixa 3/4 Profile Expression Sheet"
+                  referrerpolicy="no-referrer"
+                  class="w-full h-full object-cover"
+                  onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='https://placehold.co/320x320/8F111D/FBF7EE?text=Lixa+3%2F4';}else{this.style.opacity='0';}"
+                />
+              </div>
+              <div class="relative aspect-square overflow-hidden rounded bg-[#C98A5B]">
+                <img
+                  src="/assets/illustration-3.jpg"
+                  alt="Ike Zu Character Turnaround Side View"
+                  referrerpolicy="no-referrer"
+                  class="w-full h-full object-cover"
+                  onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='https://placehold.co/320x320/B45309/FBF7EE?text=Ike+Zu+Side';}else{this.style.opacity='0';}"
+                />
+              </div>
+              <div class="relative aspect-square overflow-hidden rounded bg-[#2B1214]">
+                <img
+                  src="/assets/illustration-4.jpg"
+                  alt="Stylized Motorcycle Prop Design"
+                  referrerpolicy="no-referrer"
+                  class="w-full h-full object-cover"
+                  onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='https://placehold.co/320x320/3B0A0D/F5D6B3?text=Prop+Rig';}else{this.style.opacity='0';}"
+                />
+              </div>
+              <div class="relative aspect-square overflow-hidden rounded bg-[#EFE3D5]">
+                <img
+                  src="/assets/illustration-5.jpg"
+                  alt="Minimalist Figure Silhouette Study"
+                  referrerpolicy="no-referrer"
+                  class="w-full h-full object-cover"
+                  onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='https://placehold.co/320x320/E7D9C5/4C060C?text=Lixa+Back';}else{this.style.opacity='0';}"
+                />
+              </div>
+              <div class="relative aspect-square overflow-hidden rounded bg-[#854D0E]">
+                <img
+                  src="/assets/illustration-6.jpg"
+                  alt="Ike Zu Garden Outfit Concept"
+                  referrerpolicy="no-referrer"
+                  class="w-full h-full object-cover"
+                  onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='https://placehold.co/320x320/713F12/FBF7EE?text=Ike+Garden';}else{this.style.opacity='0';}"
+                />
+              </div>
+              <div class="relative aspect-square overflow-hidden rounded bg-[#F5EDE2]">
+                <img
+                  src="/assets/illustration-7.jpg"
+                  alt="Action Pose Cyclist Illustration"
+                  referrerpolicy="no-referrer"
+                  class="w-full h-full object-cover"
+                  onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='https://placehold.co/320x320/FBF7EE/7C0B16?text=Pose+Sheet';}else{this.style.opacity='0';}"
+                />
+              </div>
+              <div class="relative aspect-square overflow-hidden rounded bg-[#5E0A12]">
+                <img
+                  src="/assets/illustration-8.jpg"
+                  alt="Editorial Character Poster Study"
+                  referrerpolicy="no-referrer"
+                  class="w-full h-full object-cover"
+                  onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='https://placehold.co/320x320/6B0912/F5D6B3?text=8K+Turnaround';}else{this.style.opacity='0';}"
+                />
+              </div>
+            </div>
+          </div>
+
+          <div class="slide-content mt-4 pt-3 border-t border-[#7C0B16]/14 flex items-end justify-between gap-4">
+            <div>
+              <p class="text-[10px] font-bold uppercase tracking-[0.22em] text-[#7C0B16]">
+                01 · Character &amp; Asset Sheets
+              </p>
+              <h3 class="font-display text-3xl sm:text-4xl tracking-[0.08em] text-[#7C0B16] leading-none mt-1">
+                ILL<span class="split-letter-burgundy">U</span>STRATI<span class="split-letter-burgundy">O</span>N
+              </h3>
+            </div>
+            <p class="text-[11px] leading-snug text-[#524340] max-w-[54%] text-right">
+              8K multi-angle character turnaround sheets for <strong class="text-[#1D1615]">Lixa</strong> &amp;
+              <strong class="text-[#1D1615]">@Ike Zu</strong> with stylized editorial art.
+            </p>
+          </div>
+        </article>
+
+        <!-- SLOT 02: TYPOGRAPHY (Left Title + 2x2 Poster Grid) -->
+        <article
+          id="section-typography"
+          role="button"
+          tabindex="0"
+          data-project-id="typography"
+          class="slide-cream slide-interactive p-5 sm:p-6 flex flex-col justify-between scroll-mt-20"
+        >
+          <div class="slide-content grid grid-cols-12 gap-4 items-center flex-1">
+            <div class="col-span-5 flex flex-col justify-center">
+              <p class="text-[10px] font-bold uppercase tracking-[0.22em] text-[#7C0B16]">
+                02 · Lettering &amp; Titles
+              </p>
+              <h3 class="font-display text-3xl sm:text-4xl tracking-[0.08em] text-[#7C0B16] leading-none mt-1">
+                TYP<span class="split-letter-burgundy">O</span>GRAPHY
+              </h3>
+              <p class="mt-3 text-[11px] leading-relaxed text-[#524340]">
+                Custom display lettering, cinema title lockups, and expressive kinetic typographic
+                posters built for editorial and screen impact.
+              </p>
+            </div>
+
+            <div class="col-span-7 grid grid-cols-2 gap-2">
+              <div
+                class="aspect-[4/5] rounded-md overflow-hidden border border-[#7C0B16]/15 bg-[#1C0406] shadow-md -rotate-1"
+              >
+                <img
+                  src="/assets/typography-1.jpg"
+                  alt="High-Contrast Monochrome Editorial Lettering Poster"
+                  referrerpolicy="no-referrer"
+                  class="w-full h-full object-cover"
+                  onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='https://placehold.co/320x400/1E0407/FBF7EE?text=FILM+TITLE+I';}else{this.style.opacity='0';}"
+                />
+              </div>
+              <div
+                class="aspect-[4/5] rounded-md overflow-hidden border border-[#7C0B16]/18 bg-[#F5EDE1] shadow-md rotate-1"
+              >
+                <img
+                  src="/assets/typography-2.jpg"
+                  alt="Custom Script Hand-Lettering Poster"
+                  referrerpolicy="no-referrer"
+                  class="w-full h-full object-cover"
+                  onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='https://placehold.co/320x400/F5EDE1/7C0B16?text=SCRIPT+LOCKUP';}else{this.style.opacity='0';}"
+                />
+              </div>
+              <div
+                class="aspect-[4/5] rounded-md overflow-hidden border border-[#7C0B16]/15 bg-[#E9B949] shadow-md rotate-1"
+              >
+                <img
+                  src="/assets/typography-3.jpg"
+                  alt="Warm Display Poster Typography"
+                  referrerpolicy="no-referrer"
+                  class="w-full h-full object-cover"
+                  onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='https://placehold.co/320x400/E5B545/3B0408?text=DISPLAY+TYPE';}else{this.style.opacity='0';}"
+                />
+              </div>
+              <div
+                class="aspect-[4/5] rounded-md overflow-hidden border border-[#7C0B16]/15 bg-[#7C0B16] shadow-md -rotate-1"
+              >
+                <img
+                  src="/assets/typography-4.jpg"
+                  alt="Cinematic Title Treatment Poster"
+                  referrerpolicy="no-referrer"
+                  class="w-full h-full object-cover"
+                  onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='https://placehold.co/320x400/6B0912/F5D6B3?text=TITLE+SEQ';}else{this.style.opacity='0';}"
+                />
+              </div>
+            </div>
+          </div>
+
+          <div class="slide-content mt-4 pt-3 border-t border-[#7C0B16]/14 flex items-center justify-between text-[11px] text-[#524340]">
+            <span>Custom Lockups · Film Credits</span>
+            <span class="text-[#7C0B16] font-semibold">Inspect Project &rarr;</span>
+          </div>
+        </article>
+
+        <!-- SLOT 03: BOOK COVER (Floating 3D Angled Book Mockups) -->
+        <article
+          id="section-book-cover"
+          role="button"
+          tabindex="0"
+          data-project-id="book-cover"
+          class="slide-cream slide-interactive p-5 sm:p-6 flex flex-col justify-between scroll-mt-20"
+        >
+          <div class="slide-content">
+            <p class="text-[10px] font-bold uppercase tracking-[0.22em] text-[#7C0B16]">
+              03 · Editorial &amp; Story Bibles
+            </p>
+            <h3 class="font-display text-3xl sm:text-4xl tracking-[0.08em] text-[#7C0B16] leading-none mt-1">
+              B<span class="split-letter-burgundy">OO</span>K C<span class="split-letter-burgundy">O</span>VER
+            </h3>
+            <p class="mt-2 text-[11px] leading-relaxed text-[#524340] max-w-xs">
+              Narrative world-building production bibles and contemporary hardcover book designs
+              staged on a warm cream studio plane.
+            </p>
+          </div>
+
+          <div class="slide-content book-stage relative h-48 sm:h-52 my-2 flex items-center justify-center">
+            <div
+              class="book-3d absolute top-2 right-5 sm:right-7 w-24 h-32 rounded-[3px] overflow-hidden border border-[#7C0B16]/25 bg-[#EFE4D6]"
+            >
+              <img
+                src="/assets/book-cover-1.jpg"
+                alt="Botanical Story Bible Book Cover Mockup"
+                referrerpolicy="no-referrer"
+                class="w-full h-full object-cover"
+                onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='https://placehold.co/260x360/EFE4D6/7C0B16?text=IKE+GARDEN+BIBLE';}else{this.style.opacity='0';}"
+              />
+            </div>
+
+            <div
+              class="book-3d absolute bottom-3 left-5 sm:left-8 w-24 h-32 rounded-[3px] overflow-hidden border border-[#7C0B16]/35 bg-[#5E0710]"
+            >
+              <img
+                src="/assets/book-cover-2.jpg"
+                alt="35mm Film Story Bible Hardcover Mockup"
+                referrerpolicy="no-referrer"
+                class="w-full h-full object-cover"
+                onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='https://placehold.co/260x360/5E0710/FBF7EE?text=BENIH+MASA+DEPAN';}else{this.style.opacity='0';}"
+              />
+            </div>
+
+            <div
+              class="book-3d absolute bottom-1 right-10 sm:right-14 w-24 h-32 rounded-[3px] overflow-hidden border border-[#7C0B16]/25 bg-[#F5D6B3]"
+            >
+              <img
+                src="/assets/book-cover-3.jpg"
+                alt="Visual Monograph Book Cover Mockup"
+                referrerpolicy="no-referrer"
+                class="w-full h-full object-cover"
+                onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='https://placehold.co/260x360/E9D7C2/4F060D?text=VISUAL+MONOGRAPH';}else{this.style.opacity='0';}"
+              />
+            </div>
+          </div>
+
+          <div class="slide-content pt-3 border-t border-[#7C0B16]/14 flex items-center justify-between text-[11px] text-[#524340]">
+            <span>Hardcover · Production Bibles</span>
+            <span class="text-[#7C0B16] font-semibold">Inspect Project &rarr;</span>
+          </div>
+        </article>
+      </section>
+
+      <!-- =================================================================== -->
+      <!-- ROW 4: ASYMMETRIC 2-COLUMN — DIGITAL IMAGING (5) + OTHER PROJECTS (7) -->
+      <!-- =================================================================== -->
+      <section
+        aria-label="Digital Imaging and Chapter Divider"
+        class="grid grid-cols-1 lg:grid-cols-12 gap-5 items-stretch"
+      >
+        <!-- SLOT 04 (5 Cols): DIGITAL IMAGING -->
+        <article
+          id="section-digital-imaging"
+          role="button"
+          tabindex="0"
+          data-project-id="digital-imaging"
+          class="slide-cream slide-interactive lg:col-span-5 p-6 flex flex-col justify-between scroll-mt-20"
+        >
+          <div class="slide-content">
+            <p class="text-[10px] font-bold uppercase tracking-[0.22em] text-[#7C0B16]">
+              04 · Photo Compositing &amp; 35mm Grade
+            </p>
+            <h3 class="font-display text-3xl sm:text-4xl tracking-[0.08em] text-[#7C0B16] leading-none mt-1">
+              DIGITAL IMAGING
+            </h3>
+            <p class="mt-2 text-xs leading-relaxed text-[#524340]">
+              Atmospheric relighting, seamless matte compositing, and 35mm analog film color grading
+              studies.
+            </p>
+          </div>
+
+          <div class="slide-content mt-5 grid grid-cols-12 gap-2.5 items-stretch">
+            <div class="col-span-6 aspect-[3/4] rounded-lg overflow-hidden border border-[#7C0B16]/16 bg-[#3A0609]">
+              <img
+                src="/assets/digital-imaging-1.jpg"
+                alt="Dramatic Studio Portrait Relighting Composite"
+                referrerpolicy="no-referrer"
+                class="w-full h-full object-cover"
+                onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='https://placehold.co/360x480/4F060D/FBF7EE?text=35MM+PORTRAIT+GRADE';}else{this.style.opacity='0';}"
+              />
+            </div>
+            <div class="col-span-6 grid grid-rows-3 gap-2.5">
+              <div class="rounded-lg overflow-hidden border border-[#7C0B16]/16 bg-[#4B070B]">
+                <img
+                  src="/assets/digital-imaging-2.jpg"
+                  alt="Atmospheric Night Composite"
+                  referrerpolicy="no-referrer"
+                  class="w-full h-full object-cover"
+                  onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='https://placehold.co/360x160/6B0912/F5D6B3?text=NOIR+RELIGHTING';}else{this.style.opacity='0';}"
+                />
+              </div>
+              <div class="rounded-lg overflow-hidden border border-[#7C0B16]/16 bg-[#5E0B10]">
+                <img
+                  src="/assets/digital-imaging-3.jpg"
+                  alt="Desert Dusk Matte Painting Composite"
+                  referrerpolicy="no-referrer"
+                  class="w-full h-full object-cover"
+                  onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='https://placehold.co/360x160/7C0B16/FDE68A?text=MATTE+COMPOSITE';}else{this.style.opacity='0';}"
+                />
+              </div>
+              <div class="rounded-lg overflow-hidden border border-[#7C0B16]/16 bg-[#3D090B]">
+                <img
+                  src="/assets/digital-imaging-4.jpg"
+                  alt="35mm Film Halation Color Grade Study"
+                  referrerpolicy="no-referrer"
+                  class="w-full h-full object-cover"
+                  onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='https://placehold.co/360x160/4C060C/FBF7EE?text=ANALOG+COLOR+LUT';}else{this.style.opacity='0';}"
+                />
+              </div>
+            </div>
+          </div>
+
+          <div class="slide-content mt-4 pt-3 border-t border-[#7C0B16]/14 flex items-center justify-between text-[11px] text-[#524340]">
+            <span>Retouching · 35mm Color Pipeline</span>
+            <span class="text-[#7C0B16] font-semibold">Inspect Project &rarr;</span>
+          </div>
+        </article>
+
+        <!-- CHAPTER DIVIDER (7 Cols): OTHER PROJECTS (Deep Burgundy Focal Accent) -->
+        <article
+          id="section-other-projects"
+          class="slide-burgundy lg:col-span-7 p-8 sm:p-10 lg:p-12 flex flex-col items-center justify-center text-center scroll-mt-20"
+        >
+          <div class="slide-content max-w-xl mx-auto">
+            <p class="text-[11px] font-semibold uppercase tracking-[0.28em] text-[#F5D6B3] mb-4">
+              Chapter 05 · Film &amp; Commercial Commissions
+            </p>
+
+            <h2
+              class="framed-display-cream font-display text-5xl sm:text-6xl lg:text-7xl tracking-[0.1em] text-[#FAF3E8] leading-none"
+            >
+              <span class="split-letter">O</span>THER PR<span class="split-letter">O</span>JECTS
+            </h2>
+
+            <p class="mt-6 text-xs sm:text-sm leading-relaxed text-[#F0DCD6]">
+              Expanding beyond standalone visual studies into full-scale generative AI filmmaking,
+              corporate legal identity, household retail packaging, multi-page brand profile books,
+              and 8K print-calibrated apparel production.
+            </p>
+
+            <div
+              class="mt-7 flex flex-wrap items-center justify-center gap-x-5 gap-y-2 text-[11px] font-semibold uppercase tracking-[0.18em] text-[#F5D6B3]"
+            >
+              <a href="#section-ai-filmmaking" class="hover:text-[#FAF3E8] transition-colors whitespace-nowrap"
+                >AI Filmmaking</a
+              >
+              <span aria-hidden="true" class="text-[#FAF3E8]/25">/</span>
+              <a href="#section-law-office" class="hover:text-[#FAF3E8] transition-colors whitespace-nowrap"
+                >Law Office</a
+              >
+              <span aria-hidden="true" class="text-[#FAF3E8]/25">/</span>
+              <a href="#section-saroka" class="hover:text-[#FAF3E8] transition-colors whitespace-nowrap"
+                >Saroka Packaging</a
+              >
+              <span aria-hidden="true" class="text-[#FAF3E8]/25">/</span>
+              <a href="#section-vector-umkm" class="hover:text-[#FAF3E8] transition-colors whitespace-nowrap"
+                >UMKM Apparel</a
+              >
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <!-- =================================================================== -->
+      <!-- ROW 5: FULL-WIDTH FEATURED SLIDE — AI FILMMAKING (BURGUNDY CINEMA)  -->
+      <!-- =================================================================== -->
+      <section id="section-ai-filmmaking" aria-label="AI Filmmaking Showcase" class="scroll-mt-20">
+        <article class="slide-burgundy p-6 sm:p-8 lg:p-9">
+          <div
+            class="slide-content flex flex-col md:flex-row md:items-end justify-between gap-4 pb-6 border-b border-[#FAF3E8]/14"
+          >
+            <div>
+              <p class="text-[10px] font-semibold uppercase tracking-[0.26em] text-[#F5D6B3]">
+                Featured Discipline · Slot 08 · Generative Cinema
+              </p>
+              <h2 class="font-display text-4xl sm:text-5xl lg:text-6xl tracking-[0.09em] text-[#FAF3E8] leading-none mt-1.5">
+                AI FILMMAKING
+              </h2>
+            </div>
+            <p class="text-xs sm:text-[13px] text-[#F0DCD6] max-w-md leading-relaxed">
+              35mm live-action realism built with disciplined Story Bible workflows, strict
+              multi-angle character &amp; prop consistency, and embedded foley soundscapes.
+            </p>
+          </div>
+
+          <div class="slide-content mt-6 grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+            <div class="lg:col-span-8">
+              <div
+                class="relative aspect-video w-full rounded-xl overflow-hidden border border-[#FAF3E8]/18 bg-[#1A0204] shadow-2xl"
+              >
+                <video
+                  id="aiFilmVideo"
+                  class="w-full h-full object-cover bg-[#1A0204]"
+                  controls
+                  playsinline
+                  preload="metadata"
+                  poster="/assets/film-poster-1.jpg"
+                  aria-label="Benih Dari Masa Depan (35mm Live-Action Series)"
+                >
+                  <source id="aiFilmSource" src="/assets/film-video-1.mp4" type="video/mp4" />
+                  Your browser does not support HTML5 MP4 video playback.
+                </video>
+
+                <!-- Graceful Fallback Preview Shown Until Local MP4 File Is Uploaded -->
+                <div
+                  id="aiFilmFallbackOverlay"
+                  class="hidden absolute inset-0 flex flex-col items-center justify-center text-center p-6 bg-[#240306]"
+                >
+                  <img
+                    id="aiFilmFallbackPoster"
+                    src="/assets/film-poster-1.jpg"
+                    alt="Film preview poster"
+                    referrerpolicy="no-referrer"
+                    class="absolute inset-0 w-full h-full object-cover opacity-35"
+                  />
+                  <div
+                    class="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#1A0204]/95 via-[#2B0306]/70 to-[#1A0204]/60"
+                  ></div>
+                  <div class="relative z-10 max-w-md flex flex-col items-center">
+                    <div
+                      class="w-14 h-14 rounded-full bg-[#7C0B16]/90 border border-[#F5D6B3]/45 text-[#FAF3E8] flex items-center justify-center shadow-lg"
+                    >
+                      <svg class="w-6 h-6 ml-0.5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M8 5.14v14l11-7-11-7z" />
+                      </svg>
+                    </div>
+                    <p
+                      id="aiFilmFallbackTitle"
+                      class="mt-3.5 font-condensed text-lg sm:text-xl font-semibold tracking-wide text-[#FAF3E8]"
+                    >
+                      Benih Dari Masa Depan (35mm Live-Action Series)
+                    </p>
+                    <p class="mt-1.5 text-xs text-[#E6CBC4] leading-relaxed">
+                      Place your MP4 video file at
+                      <code
+                        id="aiFilmFallbackPath"
+                        class="rounded bg-[#FAF3E8]/12 px-2 py-0.5 font-mono text-[11px] text-[#F5D6B3]"
+                        >/assets/film-video-1.mp4</code
+                      >
+                      to play directly in this cinema frame.
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <div
+                class="mt-4 flex flex-wrap items-center justify-between gap-3 text-xs text-[#E6CBC4]"
+              >
+                <div class="flex flex-wrap items-center gap-2.5">
+                  <span id="activeFilmFormat" class="font-semibold text-[#FAF3E8]"
+                    >35mm Live-Action Series</span
+                  >
+                  <span aria-hidden="true" class="text-[#F5D6B3]/70">·</span>
+                  <span id="activeFilmPipeline" class="text-[#E6CBC4]"
+                    >Google Flow + Story Bible + Embedded Foley</span
+                  >
+                </div>
+                <button
+                  type="button"
+                  data-project-id="ai-filmmaking"
+                  class="text-[11px] font-semibold uppercase tracking-[0.18em] text-[#F5D6B3] hover:text-[#FAF3E8] transition-colors cursor-pointer whitespace-nowrap"
+                >
+                  View Production Breakdown &rarr;
+                </button>
+              </div>
+            </div>
+
+            <div class="lg:col-span-4 flex flex-col justify-between gap-4">
+              <div role="tablist" aria-label="AI Filmmaking Reels" class="space-y-2.5" id="filmTabsContainer"></div>
+
+              <div class="rounded-xl border border-[#FAF3E8]/14 bg-[#260305]/80 p-4 sm:p-5">
+                <p class="text-[10px] font-semibold uppercase tracking-[0.22em] text-[#F5D6B3]">
+                  Production Brief
+                </p>
+                <h3 id="activeFilmTitle" class="mt-1.5 font-condensed text-lg font-semibold tracking-wide text-[#FAF3E8]">
+                  Benih Dari Masa Depan (35mm Live-Action Series)
+                </h3>
+                <p id="activeFilmSummary" class="mt-2 text-xs leading-relaxed text-[#E6CBC4]">
+                  A narrative sci-fi drama shot through a calibrated 35mm live-action pipeline,
+                  preserving facial geometry, wardrobe texture, and natural foley ambiance across
+                  every camera angle.
+                </p>
+                <div class="mt-4 pt-3 border-t border-[#FAF3E8]/12 grid grid-cols-2 gap-3 text-[11px]">
+                  <div>
+                    <span class="block text-[10px] uppercase tracking-[0.16em] text-[#D8B4AC]">Aspect / Grade</span>
+                    <span id="activeFilmSpecA" class="mt-0.5 block font-medium text-[#FAF3E8]">16:9 · 35mm Kodak LUT</span>
+                  </div>
+                  <div>
+                    <span class="block text-[10px] uppercase tracking-[0.16em] text-[#D8B4AC]">Audio Design</span>
+                    <span id="activeFilmSpecB" class="mt-0.5 block font-medium text-[#FAF3E8]">Embedded Foley Mix</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <!-- =================================================================== -->
+      <!-- ROW 6: 3-COLUMN COMMERCIAL & EDITORIAL GRID (CREAM & BURGUNDY)      -->
+      <!-- =================================================================== -->
+      <section
+        aria-label="Commercial Client Commissions and Packaging"
+        class="grid grid-cols-1 lg:grid-cols-3 gap-5 items-stretch"
+      >
+        <!-- SLOT 05: LAW OFFICE GADING SIMANJUNTAK -->
+        <article
+          id="section-law-office"
+          role="button"
+          tabindex="0"
+          data-project-id="law-office"
+          class="slide-cream slide-interactive p-5 sm:p-6 flex flex-col justify-between scroll-mt-20"
+        >
+          <div class="pointer-events-none absolute top-0 left-1/2 -translate-x-1/2 w-56 h-48 spotlight-cone-cream z-[1]"></div>
+
+          <div class="slide-content text-center">
+            <p class="text-[10px] font-bold uppercase tracking-[0.22em] text-[#7C0B16]">
+              05 · Corporate Visual Identity
+            </p>
+            <h3 class="font-display text-3xl sm:text-[34px] tracking-[0.07em] text-[#7C0B16] leading-[0.95] mt-1">
+              LAW <span class="split-letter-burgundy">O</span>FFICE GADING SIMANJ<span class="split-letter-burgundy">U</span>NTAK
+            </h3>
+          </div>
+
+          <div class="slide-content my-5 grid grid-cols-3 gap-2.5 items-end">
+            <div class="flex flex-col items-center">
+              <div class="w-full aspect-[4/3] rounded-md overflow-hidden border border-[#7C0B16]/18 bg-[#380508] shadow-md">
+                <img
+                  src="/assets/law-office-1.jpg"
+                  alt="Law Office Gading Simanjuntak Corporate Stationery System"
+                  referrerpolicy="no-referrer"
+                  class="w-full h-full object-cover"
+                  onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='https://placehold.co/320x240/4F060D/FBF7EE?text=FIRM+STATIONERY';}else{this.style.opacity='0';}"
+                />
+              </div>
+              <div class="w-full h-8 mt-1.5 rounded-t bg-gradient-to-b from-[#7C0B16]/18 to-[#7C0B16]/6 border-t border-[#7C0B16]/30"></div>
+            </div>
+
+            <div class="flex flex-col items-center">
+              <div class="w-full aspect-[3/4] rounded-md overflow-hidden border border-[#7C0B16]/35 bg-[#4C060C] shadow-lg">
+                <img
+                  src="/assets/law-office-2.jpg"
+                  alt="Law Office Gading Simanjuntak Firm Profile Layout"
+                  referrerpolicy="no-referrer"
+                  class="w-full h-full object-cover"
+                  onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='https://placehold.co/320x420/7C0B16/FBF7EE?text=FIRM+PROFILE';}else{this.style.opacity='0';}"
+                />
+              </div>
+              <div class="w-full h-12 mt-1.5 rounded-t bg-gradient-to-b from-[#7C0B16]/22 to-[#7C0B16]/8 border-t border-[#7C0B16]/35"></div>
+            </div>
+
+            <div class="flex flex-col items-center">
+              <div class="w-full aspect-[4/3] rounded-md overflow-hidden border border-[#7C0B16]/18 bg-[#380508] shadow-md">
+                <img
+                  src="/assets/law-office-3.jpg"
+                  alt="Law Office Gading Simanjuntak Legal Communication Collateral"
+                  referrerpolicy="no-referrer"
+                  class="w-full h-full object-cover"
+                  onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='https://placehold.co/320x240/5E0710/F5D6B3?text=LEGAL+KIT';}else{this.style.opacity='0';}"
+                />
+              </div>
+              <div class="w-full h-6 mt-1.5 rounded-t bg-gradient-to-b from-[#7C0B16]/15 to-[#7C0B16]/5 border-t border-[#7C0B16]/25"></div>
+            </div>
+          </div>
+
+          <div class="slide-content pt-3 border-t border-[#7C0B16]/14">
+            <p class="text-[11px] leading-relaxed text-[#524340]">
+              Authoritative corporate visual identity, executive firm profile layouts, and official
+              legal communication materials.
+            </p>
+            <div class="mt-2.5 flex items-center justify-between text-[11px] text-[#524340]">
+              <span>Identity · Stationery · Firm Profile</span>
+              <span class="text-[#7C0B16] font-semibold">Case Study &rarr;</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- SLOT 06: JAR LABEL DESIGN & SAROKA -->
+        <article
+          id="section-saroka"
+          role="button"
+          tabindex="0"
+          data-project-id="jar-saroka"
+          class="slide-cream slide-interactive p-5 sm:p-6 flex flex-col justify-between scroll-mt-20"
+        >
+          <div class="slide-content grid grid-cols-12 gap-3.5 items-start flex-1">
+            <div class="col-span-5 flex flex-col justify-between h-full">
+              <div>
+                <p class="text-[10px] font-bold uppercase tracking-[0.2em] text-[#7C0B16]">
+                  06 · Packaging &amp; Retail
+                </p>
+                <h3 class="font-display text-3xl tracking-[0.07em] text-[#7C0B16] leading-[0.95] mt-1">
+                  JAR LABEL &amp; SAR<span class="split-letter-burgundy">O</span>KA
+                </h3>
+              </div>
+
+              <div class="relative mt-4 flex flex-col items-center">
+                <div class="relative z-10 w-24 h-24 rounded-full overflow-hidden border-2 border-[#FBF7EE] bg-[#7C0B16] shadow-lg -mb-4">
+                  <img
+                    src="/assets/saroka-podium.jpg"
+                    alt="3D Podium Product Packaging Showcase for Jar Label and Saroka"
+                    referrerpolicy="no-referrer"
+                    class="w-full h-full object-cover"
+                    onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='https://placehold.co/260x260/7C0B16/FBF7EE?text=JAR+PACK';}else{this.style.opacity='0';}"
+                  />
+                </div>
+                <div class="w-full max-w-[130px]">
+                  <div class="podium-top h-5 w-full rounded-[50%]"></div>
+                  <div class="podium-cylinder -mt-2.5 h-16 w-full rounded-b-xl"></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-span-7 flex flex-col gap-2.5">
+              <div class="grid grid-cols-4 gap-1.5 rounded-lg bg-[#EFE6D6] p-2 border border-[#7C0B16]/12">
+                <div class="aspect-square rounded-full overflow-hidden border border-[#7C0B16]/30 bg-[#6B1D14]">
+                  <img
+                    src="/assets/saroka-label-1.jpg"
+                    alt="Jar Lid Label Variant 1"
+                    referrerpolicy="no-referrer"
+                    class="w-full h-full object-cover"
+                    onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='https://placehold.co/120x120/6B1D14/FBF7EE?text=01';}else{this.style.opacity='0';}"
+                  />
+                </div>
+                <div class="aspect-square rounded-full overflow-hidden border border-[#7C0B16]/30 bg-[#8A3B1E]">
+                  <img
+                    src="/assets/saroka-label-2.jpg"
+                    alt="Jar Lid Label Variant 2"
+                    referrerpolicy="no-referrer"
+                    class="w-full h-full object-cover"
+                    onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='https://placehold.co/120x120/8A3B1E/FBF7EE?text=02';}else{this.style.opacity='0';}"
+                  />
+                </div>
+                <div class="aspect-square rounded-full overflow-hidden border border-[#7C0B16]/30 bg-[#7C0B16]">
+                  <img
+                    src="/assets/saroka-label-3.jpg"
+                    alt="Jar Lid Label Variant 3"
+                    referrerpolicy="no-referrer"
+                    class="w-full h-full object-cover"
+                    onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='https://placehold.co/120x120/7C0B16/F5D6B3?text=03';}else{this.style.opacity='0';}"
+                  />
+                </div>
+                <div class="aspect-square rounded-full overflow-hidden border border-[#7C0B16]/30 bg-[#5C3A21]">
+                  <img
+                    src="/assets/saroka-label-4.jpg"
+                    alt="Jar Lid Label Variant 4"
+                    referrerpolicy="no-referrer"
+                    class="w-full h-full object-cover"
+                    onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='https://placehold.co/120x120/5C3A21/FBF7EE?text=04';}else{this.style.opacity='0';}"
+                  />
+                </div>
+                <div class="aspect-square rounded-full overflow-hidden border border-[#7C0B16]/30 bg-[#785219]">
+                  <img
+                    src="/assets/saroka-label-5.jpg"
+                    alt="Jar Lid Label Variant 5"
+                    referrerpolicy="no-referrer"
+                    class="w-full h-full object-cover"
+                    onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='https://placehold.co/120x120/785219/FEF3C7?text=05';}else{this.style.opacity='0';}"
+                  />
+                </div>
+                <div class="aspect-square rounded-full overflow-hidden border border-[#7C0B16]/30 bg-[#5E1B28]">
+                  <img
+                    src="/assets/saroka-label-6.jpg"
+                    alt="Jar Lid Label Variant 6"
+                    referrerpolicy="no-referrer"
+                    class="w-full h-full object-cover"
+                    onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='https://placehold.co/120x120/5E1B28/FBF7EE?text=06';}else{this.style.opacity='0';}"
+                  />
+                </div>
+                <div class="aspect-square rounded-full overflow-hidden border border-[#7C0B16]/30 bg-[#881337]">
+                  <img
+                    src="/assets/saroka-label-7.jpg"
+                    alt="Jar Lid Label Variant 7"
+                    referrerpolicy="no-referrer"
+                    class="w-full h-full object-cover"
+                    onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='https://placehold.co/120x120/881337/FFE4E6?text=07';}else{this.style.opacity='0';}"
+                  />
+                </div>
+                <div class="aspect-square rounded-full overflow-hidden border border-[#7C0B16]/30 bg-[#4F060D]">
+                  <img
+                    src="/assets/saroka-label-8.jpg"
+                    alt="Jar Lid Label Variant 8"
+                    referrerpolicy="no-referrer"
+                    class="w-full h-full object-cover"
+                    onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='https://placehold.co/120x120/4F060D/F5D6B3?text=08';}else{this.style.opacity='0';}"
+                  />
+                </div>
+              </div>
+
+              <div class="aspect-[16/9] rounded-lg overflow-hidden border border-[#7C0B16]/16 bg-[#4C060C] shadow-sm">
+                <img
+                  src="/assets/saroka-banner.jpg"
+                  alt="Saroka Household and Homeware Store Retail Packaging Visuals"
+                  referrerpolicy="no-referrer"
+                  class="w-full h-full object-cover"
+                  onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='https://placehold.co/480x270/6B0912/F5D6B3?text=SAROKA+HOMEWARE';}else{this.style.opacity='0';}"
+                />
+              </div>
+
+              <p class="text-[11px] leading-snug text-[#524340]">
+                Retail product packaging and visual merchandising for
+                <strong class="text-[#1D1615]">Saroka</strong> (household &amp; homeware store) and
+                multi-SKU jar label series.
+              </p>
+            </div>
+          </div>
+
+          <div class="slide-content mt-4 pt-3 border-t border-[#7C0B16]/14 flex items-center justify-between text-[11px] text-[#524340]">
+            <span>Saroka Retail · Die-Cut Labels</span>
+            <span class="text-[#7C0B16] font-semibold">Inspect Project &rarr;</span>
+          </div>
+        </article>
+
+        <!-- SLOT 07: BRAND PROFILE BOOK DESIGN -->
+        <article
+          id="section-brand-profile"
+          role="button"
+          tabindex="0"
+          data-project-id="brand-profile"
+          class="slide-cream slide-interactive p-5 sm:p-6 flex flex-col justify-between scroll-mt-20"
+        >
+          <div class="slide-content">
+            <p class="text-[10px] font-bold uppercase tracking-[0.22em] text-[#7C0B16]">
+              07 · Editorial Guidelines
+            </p>
+            <h3 class="font-display text-3xl sm:text-[34px] tracking-[0.07em] text-[#7C0B16] leading-[0.95] mt-1">
+              BRAND PR<span class="split-letter-burgundy">O</span>FILE B<span class="split-letter-burgundy">OO</span>K DESIGN
+            </h3>
+          </div>
+
+          <div class="slide-content my-4 grid grid-cols-2 gap-3">
+            <div class="book-spread aspect-[16/10] rounded overflow-hidden border border-[#7C0B16]/18 bg-[#F2EAE0]">
+              <img
+                src="/assets/brand-book-1.jpg"
+                alt="Brand Profile Book Open Editorial Spread 1"
+                referrerpolicy="no-referrer"
+                class="w-full h-full object-cover"
+                onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='https://placehold.co/400x250/F2EAE0/7C0B16?text=SPREAD+01+IDENTITY';}else{this.style.opacity='0';}"
+              />
+            </div>
+            <div class="book-spread aspect-[16/10] rounded overflow-hidden border border-[#7C0B16]/18 bg-[#FFFDF8]">
+              <img
+                src="/assets/brand-book-2.jpg"
+                alt="Brand Profile Book Open Editorial Spread 2"
+                referrerpolicy="no-referrer"
+                class="w-full h-full object-cover"
+                onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='https://placehold.co/400x250/FFFDF8/7C0B16?text=SPREAD+02+GRID';}else{this.style.opacity='0';}"
+              />
+            </div>
+            <div class="book-spread aspect-[16/10] rounded overflow-hidden border border-[#7C0B16]/18 bg-[#E8DDCC]">
+              <img
+                src="/assets/brand-book-3.jpg"
+                alt="Brand Profile Book Open Editorial Spread 3"
+                referrerpolicy="no-referrer"
+                class="w-full h-full object-cover"
+                onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='https://placehold.co/400x250/E8DDCC/4F060D?text=SPREAD+03+COLOR';}else{this.style.opacity='0';}"
+              />
+            </div>
+            <div class="book-spread aspect-[16/10] rounded overflow-hidden border border-[#7C0B16]/18 bg-[#EBD9C3]">
+              <img
+                src="/assets/brand-book-4.jpg"
+                alt="Brand Profile Book Cover & Packaging Insert"
+                referrerpolicy="no-referrer"
+                class="w-full h-full object-cover"
+                onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='https://placehold.co/400x250/EBD9C3/5E0710?text=SPREAD+04+PRINT';}else{this.style.opacity='0';}"
+              />
+            </div>
+          </div>
+
+          <div class="slide-content pt-3 border-t border-[#7C0B16]/14">
+            <p class="text-[11px] leading-relaxed text-[#524340]">
+              Multi-page editorial layouts, typographic grid systems, and print-ready corporate
+              brand books.
+            </p>
+            <div class="mt-2.5 flex items-center justify-between text-[11px] text-[#524340]">
+              <span>Editorial Grids · CMYK Press</span>
+              <span class="text-[#7C0B16] font-semibold">Inspect Project &rarr;</span>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <!-- =================================================================== -->
+      <!-- ROW 7: 2-COLUMN SHOWCASE — VECTOR & UMKM (6) | PROMOTIONAL (6)      -->
+      <!-- =================================================================== -->
+      <section
+        aria-label="Vector Apparel and Promotional Campaigns"
+        class="grid grid-cols-1 lg:grid-cols-12 gap-5 items-stretch"
+      >
+        <!-- SLOT 09: VECTOR ART & UMKM APPAREL -->
+        <article
+          id="section-vector-umkm"
+          role="button"
+          tabindex="0"
+          data-project-id="vector-umkm"
+          class="slide-cream slide-interactive lg:col-span-6 p-6 flex flex-col justify-between scroll-mt-20"
+        >
+          <div class="slide-content flex flex-col sm:flex-row sm:items-end justify-between gap-3">
+            <div>
+              <p class="text-[10px] font-bold uppercase tracking-[0.22em] text-[#7C0B16]">
+                09 · 8K Print-Ready 2D Apparel
+              </p>
+              <h3 class="font-display text-3xl sm:text-4xl tracking-[0.08em] text-[#7C0B16] leading-none mt-1">
+                VECT<span class="split-letter-burgundy">O</span>R ART &amp; <span class="split-letter-burgundy">U</span>MKM APPAREL
+              </h3>
+            </div>
+            <p class="text-[11px] text-[#524340] max-w-[230px] sm:text-right leading-snug">
+              3-panel vector craft &amp; calibrated A3/A4 front/back jersey and t-shirt mockups.
+            </p>
+          </div>
+
+          <div class="slide-content my-5 grid grid-cols-3 gap-3">
+            <div class="group relative aspect-square rounded-lg overflow-hidden border border-[#7C0B16]/18 bg-[#1D0406] shadow-md">
+              <img
+                src="/assets/umkm-vector-1.jpg"
+                alt="High-Contrast Vector Character Artwork"
+                referrerpolicy="no-referrer"
+                class="w-full h-full object-cover"
+                onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='https://placehold.co/360x360/240407/F5D6B3?text=VECTOR+ART';}else{this.style.opacity='0';}"
+              />
+              <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 via-black/40 to-transparent px-2.5 py-2">
+                <span class="text-[10px] font-semibold uppercase tracking-[0.14em] text-[#FBF7EE]">Vector Craft</span>
+              </div>
+            </div>
+
+            <div class="group relative aspect-square rounded-lg overflow-hidden border border-[#7C0B16]/18 bg-[#1D0406] shadow-md">
+              <img
+                src="/assets/umkm-jersey-front.jpg"
+                alt="UMKM Apparel 8K Front Jersey Print Mockup Calibrated A4"
+                referrerpolicy="no-referrer"
+                class="w-full h-full object-cover"
+                onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='https://placehold.co/360x360/4F060D/FBF7EE?text=FRONT+A4+JERSEY';}else{this.style.opacity='0';}"
+              />
+              <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 via-black/40 to-transparent px-2.5 py-2">
+                <span class="text-[10px] font-semibold uppercase tracking-[0.14em] text-[#FBF7EE]">Front · A4 Cal.</span>
+              </div>
+            </div>
+
+            <div class="group relative aspect-square rounded-lg overflow-hidden border border-[#7C0B16]/18 bg-[#1D0406] shadow-md">
+              <img
+                src="/assets/umkm-apparel-back.jpg"
+                alt="UMKM Apparel 8K Back T-Shirt Graphic Mockup Calibrated A3"
+                referrerpolicy="no-referrer"
+                class="w-full h-full object-cover"
+                onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='https://placehold.co/360x360/6B0912/F5D6B3?text=BACK+A3+TEE+8K';}else{this.style.opacity='0';}"
+              />
+              <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 via-black/40 to-transparent px-2.5 py-2">
+                <span class="text-[10px] font-semibold uppercase tracking-[0.14em] text-[#FBF7EE]">Back · A3 8K</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="slide-content pt-3 border-t border-[#7C0B16]/14 flex items-center justify-between text-[11px] text-[#524340]">
+            <span>UMKM Apparel · 300 DPI DTF/Sublimation</span>
+            <span class="text-[#7C0B16] font-semibold">Inspect Project &rarr;</span>
+          </div>
+        </article>
+
+        <!-- SLOT 10: PROMOTIONAL CONTENT DESIGN -->
+        <article
+          id="section-promotional"
+          role="button"
+          tabindex="0"
+          data-project-id="promotional"
+          class="slide-cream slide-interactive lg:col-span-6 p-6 flex flex-col justify-between scroll-mt-20"
+        >
+          <div class="slide-content flex flex-col sm:flex-row sm:items-end justify-between gap-3">
+            <div>
+              <p class="text-[10px] font-bold uppercase tracking-[0.22em] text-[#7C0B16]">
+                10 · Digital Marketing Campaigns
+              </p>
+              <h3 class="font-display text-3xl sm:text-4xl tracking-[0.08em] text-[#7C0B16] leading-none mt-1">
+                PR<span class="split-letter-burgundy">O</span>M<span class="split-letter-burgundy">O</span>TI<span class="split-letter-burgundy">O</span>NAL C<span class="split-letter-burgundy">O</span>NTENT DESIGN
+              </h3>
+            </div>
+            <p class="text-[11px] text-[#524340] max-w-[220px] sm:text-right leading-snug">
+              Multi-screen mobile campaign visuals crafted for high-conversion launches.
+            </p>
+          </div>
+
+          <div class="slide-content my-5 relative flex items-center justify-center gap-2 sm:gap-3 py-2">
+            <div
+              class="hidden sm:block w-24 aspect-[9/16] rounded-lg overflow-hidden border border-[#7C0B16]/20 bg-[#2E0609] opacity-85 -rotate-3 shadow-md"
+            >
+              <img
+                src="/assets/promo-1.jpg"
+                alt="Digital Campaign Banner 1"
+                referrerpolicy="no-referrer"
+                class="w-full h-full object-cover"
+                onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='https://placehold.co/220x390/3D060B/F5D6B3?text=LAUNCH+01';}else{this.style.opacity='0';}"
+              />
+            </div>
+
+            <div
+              class="w-24 sm:w-28 aspect-[9/16] rounded-lg overflow-hidden border border-[#7C0B16]/20 bg-[#4F060D] -rotate-2 shadow-lg"
+            >
+              <img
+                src="/assets/promo-2.jpg"
+                alt="E-Commerce Product Spotlight 2"
+                referrerpolicy="no-referrer"
+                class="w-full h-full object-cover"
+                onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='https://placehold.co/220x390/5E0710/FBF7EE?text=PROMO+02';}else{this.style.opacity='0';}"
+              />
+            </div>
+
+            <div
+              class="relative z-10 w-32 sm:w-36 aspect-[9/17] rounded-[22px] p-1.5 bg-[#1D0406] border-2 border-[#7C0B16]/50 shadow-[0_20px_32px_rgba(72,10,16,0.34)]"
+            >
+              <div class="mx-auto mb-1 h-1.5 w-10 rounded-full bg-[#FBF7EE]/30"></div>
+              <div class="w-full h-[calc(100%-10px)] rounded-[16px] overflow-hidden bg-[#3B0509]">
+                <img
+                  src="/assets/promo-3.jpg"
+                  alt="Featured Mobile Campaign Hero Screen"
+                  referrerpolicy="no-referrer"
+                  class="w-full h-full object-cover"
+                  onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='https://placehold.co/280x520/7C0B16/FBF7EE?text=FEATURED+CAMPAIGN';}else{this.style.opacity='0';}"
+                />
+              </div>
+            </div>
+
+            <div
+              class="w-24 sm:w-28 aspect-[9/16] rounded-lg overflow-hidden border border-[#7C0B16]/20 bg-[#4F060D] rotate-2 shadow-lg"
+            >
+              <img
+                src="/assets/promo-4.jpg"
+                alt="Social Product Ad Visual 4"
+                referrerpolicy="no-referrer"
+                class="w-full h-full object-cover"
+                onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='https://placehold.co/220x390/5E0710/F5D6B3?text=PROMO+04';}else{this.style.opacity='0';}"
+              />
+            </div>
+
+            <div
+              class="hidden sm:block w-24 aspect-[9/16] rounded-lg overflow-hidden border border-[#7C0B16]/20 bg-[#2E0609] opacity-85 rotate-3 shadow-md"
+            >
+              <img
+                src="/assets/promo-5.jpg"
+                alt="Retail Social Story Campaign 5"
+                referrerpolicy="no-referrer"
+                class="w-full h-full object-cover"
+                onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='https://placehold.co/220x390/3D060B/FBF7EE?text=STORY+05';}else{this.style.opacity='0';}"
+              />
+            </div>
+          </div>
+
+          <div class="slide-content pt-3 border-t border-[#7C0B16]/14 flex items-center justify-between text-[11px] text-[#524340]">
+            <span>Social Campaigns · E-Commerce Launches</span>
+            <span class="text-[#7C0B16] font-semibold">Inspect Project &rarr;</span>
+          </div>
+        </article>
+      </section>
+
+      <!-- =================================================================== -->
+      <!-- FOOTER SLIDE: DEEP BURGUNDY CONTACT BANNER + COPY EMAIL + SOCIALS   -->
+      <!-- =================================================================== -->
+      <footer id="section-contact" class="scroll-mt-20 pb-4">
+        <div class="slide-burgundy p-6 sm:p-8 lg:p-10">
+          <div
+            class="slide-content flex flex-col lg:flex-row lg:items-center justify-between gap-6"
+          >
+            <div>
+              <p class="text-[10px] font-semibold uppercase tracking-[0.26em] text-[#F5D6B3]">
+                Available for International Commissions
+              </p>
+              <h2 class="font-display text-4xl sm:text-5xl tracking-[0.09em] text-[#FAF3E8] leading-none mt-1.5">
+                LET'S C<span class="split-letter">O</span>LLAB<span class="split-letter">O</span>RATE
+              </h2>
+              <p class="mt-2.5 text-xs sm:text-sm text-[#F0DCD6] max-w-xl">
+                Reach out for 35mm AI film production, character consistency pipelines, corporate
+                brand systems, retail packaging, or 8K print-ready apparel design.
+              </p>
+            </div>
+
+            <div class="flex flex-col sm:flex-row sm:items-center gap-3.5 shrink-0">
+              <button
+                type="button"
+                data-copy-email
+                class="inline-flex items-center justify-center gap-2.5 rounded-xl bg-[#FBF7EE] px-5 py-3 text-xs font-bold uppercase tracking-[0.18em] text-[#7C0B16] hover:bg-[#F5D6B3] transition-colors cursor-pointer whitespace-nowrap shadow-lg shadow-black/30"
+              >
+                <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                  <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                </svg>
+                <span>Copy Email</span>
+              </button>
+
+              <div class="flex flex-wrap items-center gap-2">
+                <a
+                  id="socialYoutube"
+                  href="https://www.youtube.com/@fransjtinambunan"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="inline-flex items-center gap-2 rounded-xl border border-[#FAF3E8]/20 bg-[#2E0306]/80 px-4 py-3 text-xs font-semibold uppercase tracking-[0.14em] text-[#F0DCD6] hover:border-[#F5D6B3]/65 hover:text-[#FAF3E8] transition-colors whitespace-nowrap"
+                >
+                  <svg class="w-4 h-4 text-[#F5D6B3]" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z" />
+                  </svg>
+                  <span>YouTube</span>
+                </a>
+
+                <a
+                  id="socialInstagram"
+                  href="https://www.instagram.com/fransjtinambunan"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="inline-flex items-center gap-2 rounded-xl border border-[#FAF3E8]/20 bg-[#2E0306]/80 px-4 py-3 text-xs font-semibold uppercase tracking-[0.14em] text-[#F0DCD6] hover:border-[#F5D6B3]/65 hover:text-[#FAF3E8] transition-colors whitespace-nowrap"
+                >
+                  <svg class="w-4 h-4 text-[#F5D6B3]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                    <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                  </svg>
+                  <span>Instagram</span>
+                </a>
+
+                <a
+                  id="socialBehance"
+                  href="https://www.behance.net/fransjtinambunan"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="inline-flex items-center gap-2 rounded-xl border border-[#FAF3E8]/20 bg-[#2E0306]/80 px-4 py-3 text-xs font-semibold uppercase tracking-[0.14em] text-[#F0DCD6] hover:border-[#F5D6B3]/65 hover:text-[#FAF3E8] transition-colors whitespace-nowrap"
+                >
+                  <span class="font-display text-sm tracking-wider text-[#F5D6B3]">Bē</span>
+                  <span>Behance</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="slide-content mt-7 pt-5 border-t border-[#FAF3E8]/14 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2 text-[11px] text-[#E6CBC4]"
+          >
+            <span>&copy; 2026 Frans J Tinambunan — Graphic Designer &amp; AI Filmmaking</span>
+            <span id="contactEmailDisplay" class="text-[#FAF3E8] font-medium">frans.tinambunan88@gmail.com</span>
+          </div>
+        </div>
+      </footer>
+    </main>
+
+    <!-- =================================================================== -->
+    <!-- FULL EXPERIENCE MODAL (TRIGGERED BY "VIEW FULL EXPERIENCE" BUTTON)  -->
+    <!-- =================================================================== -->
+    <div
+      id="experienceModal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="expModalTitle"
+      class="modal-backdrop fixed inset-0 z-50 hidden items-center justify-center bg-[#230407]/75 p-4 sm:p-6 backdrop-blur-md opacity-0"
+    >
+      <div
+        id="experienceModalCard"
+        class="modal-card slide-cream w-full max-w-4xl max-h-[90vh] overflow-y-auto p-6 sm:p-8 scale-95 opacity-0"
+      >
+        <div class="slide-content">
+          <!-- Header -->
+          <div class="flex items-start justify-between gap-4 pb-5 border-b border-[#7C0B16]/15">
+            <div>
+              <p class="text-[11px] font-bold uppercase tracking-[0.22em] text-[#7C0B16]">
+                Career History &amp; Capabilities Dossier
+              </p>
+              <h2
+                id="expModalTitle"
+                class="font-display text-4xl sm:text-5xl tracking-[0.07em] text-[#7C0B16] leading-none mt-1"
+              >
+                F<span class="split-letter-burgundy">U</span>LL EXPERIENCE
+              </h2>
+            </div>
+            <button
+              type="button"
+              id="expModalCloseBtn"
+              aria-label="Close full experience modal"
+              class="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-[#7C0B16]/25 bg-[#FBF7EE] text-[#7C0B16] hover:bg-[#7C0B16] hover:text-[#FBF7EE] transition-colors cursor-pointer"
+            >
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="18" y1="6" x2="6" y2="18"></line>
+                <line x1="6" y1="6" x2="18" y2="18"></line>
+              </svg>
+            </button>
+          </div>
+
+          <!-- Interactive Discipline Filter Bar -->
+          <div class="mt-5 flex flex-wrap items-center justify-between gap-3">
+            <div
+              role="tablist"
+              aria-label="Filter experience by discipline"
+              id="expFilterContainer"
+              class="inline-flex items-center gap-1 rounded-xl bg-[#EFE6D6] p-1 border border-[#7C0B16]/12"
+            >
+              <button
+                type="button"
+                data-exp-filter="all"
+                class="exp-filter-btn rounded-lg px-3.5 py-1.5 text-xs font-semibold uppercase tracking-[0.12em] bg-[#7C0B16] text-[#FBF7EE] transition-colors cursor-pointer whitespace-nowrap"
+              >
+                All Roles
+              </button>
+              <button
+                type="button"
+                data-exp-filter="design"
+                class="exp-filter-btn rounded-lg px-3.5 py-1.5 text-xs font-semibold uppercase tracking-[0.12em] text-[#524340] hover:text-[#7C0B16] transition-colors cursor-pointer whitespace-nowrap"
+              >
+                Graphic Design
+              </button>
+              <button
+                type="button"
+                data-exp-filter="film"
+                class="exp-filter-btn rounded-lg px-3.5 py-1.5 text-xs font-semibold uppercase tracking-[0.12em] text-[#524340] hover:text-[#7C0B16] transition-colors cursor-pointer whitespace-nowrap"
+              >
+                AI Filmmaking
+              </button>
+            </div>
+
+            <span class="text-xs text-[#524340]">
+              Frans J Tinambunan · Bachelor of English Dept., UNTIRTA
+            </span>
+          </div>
+
+          <!-- Dynamic Experience Timeline List -->
+          <div id="expTimelineList" class="mt-6 relative ml-3 pl-7 space-y-6">
+            <!-- Populated via JS from experienceData -->
+          </div>
+
+          <!-- Bottom Capabilities & Action Bar -->
+          <div class="mt-8 pt-5 border-t border-[#7C0B16]/15 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div class="text-xs text-[#524340]">
+              <strong class="text-[#7C0B16] uppercase tracking-[0.14em]">Education:</strong>
+              Bachelor of English Department · Sultan Ageng Tirtayasa University
+            </div>
+            <div class="flex items-center gap-2.5 shrink-0">
+              <button
+                type="button"
+                id="printResumeBtn"
+                class="inline-flex items-center gap-2 rounded-lg border border-[#7C0B16]/30 bg-transparent px-4 py-2 text-xs font-semibold uppercase tracking-[0.14em] text-[#7C0B16] hover:bg-[#7C0B16]/10 transition-colors cursor-pointer whitespace-nowrap"
+              >
+                <span>Print Summary</span>
+              </button>
+              <button
+                type="button"
+                data-copy-email
+                class="inline-flex items-center gap-2 rounded-lg bg-[#7C0B16] px-4 py-2 text-xs font-semibold uppercase tracking-[0.14em] text-[#FBF7EE] hover:bg-[#5E060F] transition-colors cursor-pointer whitespace-nowrap"
+              >
+                <span>Copy Email</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- =================================================================== -->
+    <!-- INTERACTIVE PROJECT LIGHTBOX MODAL (CREAM & BURGUNDY)               -->
+    <!-- =================================================================== -->
+    <div
+      id="projectModal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modalTitle"
+      class="modal-backdrop fixed inset-0 z-50 hidden items-center justify-center bg-[#230407]/80 p-4 sm:p-6 backdrop-blur-md opacity-0"
+    >
+      <div
+        id="projectModalCard"
+        class="modal-card slide-cream w-full max-w-4xl max-h-[90vh] overflow-y-auto p-6 sm:p-8 scale-95 opacity-0"
+      >
+        <div class="slide-content">
+          <div class="flex items-start justify-between gap-4 pb-4 border-b border-[#7C0B16]/15">
+            <div>
+              <p
+                id="modalMeta"
+                class="text-[11px] font-bold uppercase tracking-[0.22em] text-[#7C0B16]"
+              ></p>
+              <h2
+                id="modalTitle"
+                class="font-display text-3xl sm:text-5xl tracking-[0.08em] text-[#7C0B16] leading-none mt-1"
+              ></h2>
+            </div>
+            <button
+              type="button"
+              id="modalCloseBtn"
+              aria-label="Close project details"
+              class="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-[#7C0B16]/25 bg-[#FBF7EE] text-[#7C0B16] hover:bg-[#7C0B16] hover:text-[#FBF7EE] transition-colors cursor-pointer"
+            >
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="18" y1="6" x2="6" y2="18"></line>
+                <line x1="6" y1="6" x2="18" y2="18"></line>
+              </svg>
+            </button>
+          </div>
+
+          <div class="mt-6 grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+            <div class="lg:col-span-7">
+              <div
+                class="relative aspect-[16/10] w-full rounded-xl overflow-hidden border border-[#7C0B16]/18 bg-[#2E0407] shadow-lg"
+              >
+                <img
+                  id="modalMainImage"
+                  src=""
+                  alt=""
+                  referrerpolicy="no-referrer"
+                  class="w-full h-full object-cover"
+                />
+                <div
+                  class="pointer-events-none absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#210305]/88 via-[#210305]/35 to-transparent px-4 py-3"
+                >
+                  <p id="modalImageCaption" class="text-xs font-medium text-[#FBF7EE]"></p>
+                </div>
+              </div>
+
+              <div id="modalThumbnails" class="mt-3 grid grid-cols-4 gap-2.5"></div>
+            </div>
+
+            <div class="lg:col-span-5 space-y-5">
+              <div>
+                <h3 class="text-[10px] font-bold uppercase tracking-[0.22em] text-[#7C0B16]">
+                  Client &amp; Project Scope
+                </h3>
+                <p id="modalClient" class="mt-1 text-sm font-bold text-[#1D1615]"></p>
+                <p id="modalDescription" class="mt-2 text-xs sm:text-[13px] leading-relaxed text-[#453835]"></p>
+              </div>
+
+              <div class="pt-4 border-t border-[#7C0B16]/14">
+                <h3 class="text-[10px] font-bold uppercase tracking-[0.22em] text-[#7C0B16]">
+                  Technical Deliverables
+                </h3>
+                <ul id="modalDeliverables" class="mt-2.5 space-y-2 text-xs text-[#241B1A]"></ul>
+              </div>
+
+              <div class="pt-4 border-t border-[#7C0B16]/14 grid grid-cols-2 gap-3 text-xs">
+                <div>
+                  <span class="block text-[10px] uppercase tracking-[0.18em] text-[#75625D]">Pipeline / Tools</span>
+                  <span id="modalTools" class="mt-1 block font-semibold text-[#1D1615]"></span>
+                </div>
+                <div>
+                  <span class="block text-[10px] uppercase tracking-[0.18em] text-[#75625D]">Output Standard</span>
+                  <span id="modalOutput" class="mt-1 block font-semibold text-[#1D1615]"></span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-6 pt-4 border-t border-[#7C0B16]/14 flex items-center justify-between gap-4">
+            <button
+              type="button"
+              id="modalPrevBtn"
+              class="inline-flex items-center gap-2 rounded-lg border border-[#7C0B16]/25 bg-[#FBF7EE] px-4 py-2 text-xs font-semibold uppercase tracking-[0.16em] text-[#7C0B16] hover:bg-[#7C0B16] hover:text-[#FBF7EE] transition-colors cursor-pointer"
+            >
+              <span>&larr; Previous</span>
+            </button>
+            <button
+              type="button"
+              id="modalNextBtn"
+              class="inline-flex items-center gap-2 rounded-lg border border-[#7C0B16]/25 bg-[#FBF7EE] px-4 py-2 text-xs font-semibold uppercase tracking-[0.16em] text-[#7C0B16] hover:bg-[#7C0B16] hover:text-[#FBF7EE] transition-colors cursor-pointer"
+            >
+              <span>Next &rarr;</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- =================================================================== -->
+    <!-- TOAST CONFIRMATION (COPY EMAIL)                                     -->
+    <!-- =================================================================== -->
+    <div
+      id="copyToast"
+      role="status"
+      aria-live="polite"
+      class="pointer-events-none fixed bottom-5 right-5 z-50 translate-y-4 opacity-0 transition-all duration-200"
+    >
+      <div
+        class="flex items-center gap-3 rounded-xl border border-[#F5D6B3]/45 bg-[#5E060F]/95 px-4 py-3 shadow-2xl backdrop-blur-md"
+      >
+        <svg class="w-4 h-4 text-[#F5D6B3] shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <polyline points="20 6 9 17 4 12"></polyline>
+        </svg>
+        <span class="text-xs font-medium text-[#FAF3E8]">
+          Email copied: <strong id="toastEmailText" class="text-[#F5D6B3]">frans.tinambunan88@gmail.com</strong>
+        </span>
+      </div>
+    </div>
+
+    <!-- =================================================================== -->
+    <!-- VANILLA JAVASCRIPT: CONFIG, BACKLINKS, YOUTUBE, EXPERIENCE & MODAL  -->
+    <!-- =================================================================== -->
+    <script>
+      (function () {
+        'use strict';
+
+        // ===================================================================
+        // 1. CENTRALIZED BACKLINKS & CONTACT CONFIGURATION (SWAP DUMMY URLS HERE)
+        // ===================================================================
+        const PORTFOLIO_CONFIG = {
+          email: 'frans.tinambunan88@gmail.com',
+          phone: '+62 852 1957 9300',
+          phoneHref: 'https://wa.me/6285219579300',
+          socials: {
+            instagram: 'https://www.instagram.com/fransjtinambunan',
+            tiktok: 'https://www.tiktok.com/@fransjtinambunan',
+            linkedin: 'https://www.linkedin.com/in/fransjtinambunan',
+            youtube: 'https://www.youtube.com/@fransjtinambunan',
+            behance: 'https://www.behance.net/fransjtinambunan',
+          },
+          toolBacklinks: {
+            photoshop: 'https://www.behance.net/fransjtinambunan?tool=photoshop',
+            illustrator: 'https://www.behance.net/fransjtinambunan?tool=illustrator',
+            canva: 'https://www.behance.net/fransjtinambunan?tool=canva',
+            googleFlow: 'https://www.youtube.com/@fransjtinambunan?tool=google-flow',
+          },
+        };
+
+        // Full Career Timeline Data for "View Full Experience" Modal
+        const experienceData = [
+          {
+            id: 'gsa-law-office',
+            category: 'design',
+            role: 'Graphic Designer — GSA Law Office',
+            organization: 'Law Office Gading Simanjuntak',
+            period: 'Jan - Nov 2026',
+            summary:
+              "Responsible for shaping and maintaining the Law Firm's visual identity with a clean, authoritative, and professional corporate aesthetic. Encompasses corporate logo systems, book covers for legal publications, realistic 2D/3D presentation mockups, formal legal document typesetting, event documentation, and cohesive social media feed grids.",
+            highlights: [
+              'Established authoritative corporate visual guidelines & stationery suites',
+              'Designed legal publication book covers and executive firm profile layouts',
+              'Produced realistic 2D/3D presentation mockups and cohesive social feed systems',
+            ],
+            linkedSection: '#section-law-office',
+            linkedLabel: 'View Law Office Case Study',
+          },
+          {
+            id: 'ai-filmmaker-studio',
+            category: 'film',
+            role: 'AI Filmmaker & Visual Storyteller',
+            organization: 'Independent Creative Studio',
+            period: '2025 - Present',
+            summary:
+              'Directing and producing 35mm live-action AI film narratives and serialized micro-dramas using Google Flow, NotebookLM, and disciplined Story Bible workflows with strict multi-angle character/prop consistency and embedded foley audio.',
+            highlights: [
+              'Directed Benih Dari Masa Depan (35mm Live-Action Series)',
+              "Created Ike's Garden Micro-Series (5x60s) with 8K turnaround lockups for Lixa & @Ike Zu",
+              'Engineered repeatable multi-angle continuity and diegetic foley sound mixing',
+            ],
+            linkedSection: '#section-ai-filmmaking',
+            linkedLabel: 'Watch AI Filmmaking Reels',
+          },
+          {
+            id: 'media-digital',
+            category: 'design',
+            role: 'Graphic Designer — Media Digital',
+            organization: 'UMKM Apparel & Digital Brand Campaigns',
+            period: '2025 - 2026',
+            summary:
+              'Designed commercial brand assets, high-conversion social promotional visuals, and 8K print-ready front/back jersey and t-shirt graphics calibrated accurately to A3 and A4 commercial garment placements for UMKM partners.',
+            highlights: [
+              'Delivered 8K print-ready DTF & sublimation apparel layouts (A3/A4 calibrated)',
+              'Built multi-screen mobile promotional campaigns for e-commerce launches',
+              'Crafted scalable vector brand kits tailored for growing Indonesian UMKM brands',
+            ],
+            linkedSection: '#section-vector-umkm',
+            linkedLabel: 'View UMKM Apparel Works',
+          },
+          {
+            id: 'saroka-packaging',
+            category: 'design',
+            role: 'Packaging & Retail Visual Designer',
+            organization: 'Saroka Homeware & Commercial Commissions',
+            period: '2024 - 2026',
+            summary:
+              'Developed retail packaging visuals, 3D studio podium hero staging, and multi-SKU die-cut jar label systems for Saroka (household & homeware store) and artisan consumer goods.',
+            highlights: [
+              'Created cohesive 8-SKU circular jar lid and side-wrap label templates',
+              'Produced studio-lit 3D podium product displays and retail merchandising banners',
+              'Maintained CMYK print accuracy across label stocks and retail print collateral',
+            ],
+            linkedSection: '#section-saroka',
+            linkedLabel: 'View Saroka Packaging',
+          },
+        ];
+
+        // Local MP4 video and poster files stored in /assets/
+        const filmsData = [
+          {
+            id: 'benih-dari-masa-depan',
+            index: '01',
+            title: 'Benih Dari Masa Depan (35mm Live-Action Series)',
+            shortLabel: '35mm Live-Action Series',
+            duration: 'Episode Showcase · 16:9',
+            videoUrl: '/assets/film-video-1.mp4',
+            posterUrl: '/assets/film-poster-1.jpg',
+            posterFallback:
+              'https://placehold.co/1280x720/6B0912/FBF7EE?text=Benih+Dari+Masa+Depan+35mm',
+            pipeline: 'Google Flow · NotebookLM · Story Bible',
+            specA: '16:9 · 35mm Analog LUT',
+            specB: 'Embedded Foley Mix',
+            summary:
+              'A narrative 35mm live-action sci-fi drama engineered with strict Story Bible continuity, preserving actor likeness, lighting temperature, and tactile environmental foley across multi-scene cuts.',
+          },
+          {
+            id: 'ikes-garden',
+            index: '02',
+            title: "Ike's Garden Micro-Series (5x60s)",
+            shortLabel: '5x60s Micro-Series',
+            duration: '5 Episodes · 60s Each',
+            videoUrl: '/assets/film-video-2.mp4',
+            posterUrl: '/assets/film-poster-2.jpg',
+            posterFallback:
+              'https://placehold.co/1280x720/4F060D/F5D6B3?text=Ikes+Garden+5x60s+Series',
+            pipeline: 'Google Flow · 8K Turnaround Lockups',
+            specA: '5x60s Narrative Arc',
+            specB: 'Natural Garden Ambience',
+            summary:
+              "A five-part sixty-second serialized micro-drama starring @Ike Zu, demonstrating repeatable character wardrobe, botanical prop permanence, and cohesive golden-hour color grading.",
+          },
+          {
+            id: 'consistency-foley-reel',
+            index: '03',
+            title: 'Character Consistency & Embedded Foley Showreel',
+            shortLabel: 'Technical Showreel',
+            duration: 'Director Cut · HD/4K',
+            videoUrl: '/assets/film-video-3.mp4',
+            posterUrl: '/assets/film-poster-3.jpg',
+            posterFallback:
+              'https://placehold.co/1280x720/3C0409/FBF7EE?text=Character+Consistency+Showreel',
+            pipeline: 'Multi-Angle Turnarounds · Foley Layering',
+            specA: '360° Identity Retention',
+            specB: 'Synchronized Diegetic Audio',
+            summary:
+              'Behind-the-scenes technical showreel comparing 8K multi-angle character turnaround references against live-action AI cinematography paired with synchronized diegetic sound effects.',
+          },
+        ];
+
+        // Detailed Lightbox Project Data (uses exact same /assets/ files as the page cards)
+        const projectsData = [
+          {
+            id: 'illustration',
+            slot: 'Slot 01 · Character Art & Turnarounds',
+            title: 'ILLUSTRATION',
+            client: 'Original IP Development — Lixa & @Ike Zu',
+            description:
+              'An 8-panel character design portfolio featuring 8K multi-angle turnaround sheets (front, 3/4, profile, and back views) crafted for consistent animation and AI filmmaking pipelines alongside stylized editorial artwork.',
+            tools: 'Photoshop, Illustrator, Story Bible, 8K Raster',
+            output: '8K PNG Turnaround Sheets (300 DPI)',
+            deliverables: [
+              '8K multi-angle turnaround sheets for Lixa & @Ike Zu',
+              'Facial expression matrices & wardrobe color keys',
+              'Stylized editorial spot illustrations & vehicle prop rigs',
+              'Consistent lighting & silhouette reference plates',
+            ],
+            gallery: [
+              {
+                src: '/assets/illustration-1.jpg',
+                fallback: 'https://placehold.co/960x600/7C0B16/FBF7EE?text=Lixa+8K+Character+Turnaround',
+                caption: 'Lixa — 8K Front & Expression Reference Sheet',
+              },
+              {
+                src: '/assets/illustration-3.jpg',
+                fallback: 'https://placehold.co/960x600/8F111D/FBF7EE?text=Ike+Zu+Multi-Angle+Sheet',
+                caption: '@Ike Zu — Multi-Angle Wardrobe & Proportion Turnaround',
+              },
+              {
+                src: '/assets/illustration-6.jpg',
+                fallback: 'https://placehold.co/960x600/5C1814/F5D6B3?text=Ike+Garden+Concept+Art',
+                caption: "Ike's Garden — Environment & Color Palette Key",
+              },
+              {
+                src: '/assets/illustration-8.jpg',
+                fallback: 'https://placehold.co/960x600/4C060C/FBF7EE?text=Stylized+Editorial+Poster',
+                caption: 'Stylized Editorial Character Illustration Series',
+              },
+            ],
+          },
+          {
+            id: 'typography',
+            slot: 'Slot 02 · Lettering & Title Systems',
+            title: 'TYPOGRAPHY',
+            client: 'Independent Film Titles & Editorial Posters',
+            description:
+              'Custom display lettering, theatrical title lockups, and high-contrast typographic compositions combining condensed architectural letterforms with expressive brushwork.',
+            tools: 'Photoshop, Illustrator, Vector Lettering',
+            output: 'Scalable Vector & Print Poster Masters',
+            deliverables: [
+              'Custom film title lockups & opening sequence lettering',
+              '2x2 experimental typographic poster series',
+              'Bespoke display headline treatments for print & digital',
+              'Hierarchy guidelines for multi-language editorial work',
+            ],
+            gallery: [
+              {
+                src: '/assets/typography-1.jpg',
+                fallback: 'https://placehold.co/960x600/240406/FBF7EE?text=Monochrome+Film+Title+Lockup',
+                caption: 'High-Contrast Editorial Title Composition',
+              },
+              {
+                src: '/assets/typography-2.jpg',
+                fallback: 'https://placehold.co/960x600/F5EDE1/7C0B16?text=Expressive+Script+Poster',
+                caption: 'Expressive Hand-Lettered Poster Lockup',
+              },
+              {
+                src: '/assets/typography-3.jpg',
+                fallback: 'https://placehold.co/960x600/E5B545/3B0408?text=Display+Poster+Series',
+                caption: 'Bold Display Poster Typography Study',
+              },
+              {
+                src: '/assets/typography-4.jpg',
+                fallback: 'https://placehold.co/960x600/6B0912/F5D6B3?text=Cinematic+Title+Treatment',
+                caption: 'Cinematic Title Sequence Treatment',
+              },
+            ],
+          },
+          {
+            id: 'book-cover',
+            slot: 'Slot 03 · Publishing & Production Bibles',
+            title: 'BOOK COVER',
+            client: 'Narrative World-Building & Legal Publications',
+            description:
+              'Tactile hardcover book designs and visual production Story Bibles engineered for both physical offset printing and clean 3D presentation showcases.',
+            tools: 'Photoshop, Illustrator, 3D Mockup Staging',
+            output: 'CMYK Press-Ready Covers with Bleed & Spine Specs',
+            deliverables: [
+              'Front, spine, and back cover print mechanicals',
+              'Narrative Story Bible covers for AI film series',
+              '3D studio-lit presentation mockups for client pitches',
+              'Foil, matte laminate, and tactile paper finish specs',
+            ],
+            gallery: [
+              {
+                src: '/assets/book-cover-1.jpg',
+                fallback: 'https://placehold.co/960x600/7C0B16/FBF7EE?text=Ike+Garden+Story+Bible+Cover',
+                caption: "Ike's Garden — Narrative Production Story Bible Cover",
+              },
+              {
+                src: '/assets/book-cover-2.jpg',
+                fallback: 'https://placehold.co/960x600/4C060C/F5D6B3?text=Benih+Masa+Depan+Hardcover',
+                caption: 'Benih Dari Masa Depan — 35mm Series Pitch Bible',
+              },
+              {
+                src: '/assets/book-cover-3.jpg',
+                fallback: 'https://placehold.co/960x600/E9D7C2/4F060D?text=Editorial+Monograph+Cover',
+                caption: 'Contemporary Visual Monograph Hardcover Edition',
+              },
+            ],
+          },
+          {
+            id: 'digital-imaging',
+            slot: 'Slot 04 · Compositing & 35mm Grading',
+            title: 'DIGITAL IMAGING',
+            client: 'Key Art & Film Color Pipeline',
+            description:
+              'High-resolution photographic compositing, atmospheric relighting, and custom 35mm analog film grading studies built for key art, portraits, and cinema look-development.',
+            tools: 'Photoshop, 35mm Color Grading LUTs',
+            output: '16-Bit Master Composites & Look-Dev Stills',
+            deliverables: [
+              'Multi-layer studio portrait relighting & atmosphere work',
+              'Seamless environment matte compositing & perspective matching',
+              '35mm analog halation, grain structure & crimson-amber grading',
+              'Key art stills ready for theatrical & digital distribution',
+            ],
+            gallery: [
+              {
+                src: '/assets/digital-imaging-1.jpg',
+                fallback: 'https://placehold.co/960x600/4F060D/FBF7EE?text=35mm+Portrait+Relighting',
+                caption: 'Dramatic Studio Portrait Relighting & Film Grade',
+              },
+              {
+                src: '/assets/digital-imaging-2.jpg',
+                fallback: 'https://placehold.co/960x600/6B0912/F5D6B3?text=Atmospheric+Night+Composite',
+                caption: 'Atmospheric Nocturnal Composite Study',
+              },
+              {
+                src: '/assets/digital-imaging-3.jpg',
+                fallback: 'https://placehold.co/960x600/7C0B16/FDE68A?text=Matte+Environment+Compositing',
+                caption: 'Dusk Horizon Matte Environment Composite',
+              },
+              {
+                src: '/assets/digital-imaging-4.jpg',
+                fallback: 'https://placehold.co/960x600/4C060C/FBF7EE?text=Analog+35mm+Color+LUT',
+                caption: '35mm Film Color Calibration & Shadow Density',
+              },
+            ],
+          },
+          {
+            id: 'ai-filmmaking',
+            slot: 'Slot 08 · Generative Cinema Pipeline',
+            title: 'AI FILMMAKING',
+            client: 'Original Series & Commercial Film Direction',
+            description:
+              'End-to-end AI filmmaking combining NotebookLM narrative architecture, Story Bible visual lockups, Google Flow cinematography, and embedded foley audio design.',
+            tools: 'Google Flow, NotebookLM, Story Bible, Foley Audio',
+            output: '16:9 Local MP4 Master Reels (H.264, 1080p)',
+            deliverables: [
+              'Benih Dari Masa Depan — 35mm Live-Action Series',
+              "Ike's Garden — 5x60s Serialized Micro-Series",
+              'Multi-angle character & prop consistency verification reel',
+              'Embedded diegetic foley & atmospheric sound design',
+            ],
+            gallery: [
+              {
+                src: '/assets/film-poster-1.jpg',
+                fallback: 'https://placehold.co/960x600/6B0912/FBF7EE?text=Benih+Dari+Masa+Depan+35mm+Still',
+                caption: 'Benih Dari Masa Depan — 35mm Live-Action Frame Study',
+              },
+              {
+                src: '/assets/film-poster-2.jpg',
+                fallback: 'https://placehold.co/960x600/4F060D/F5D6B3?text=Ikes+Garden+5x60s+Still',
+                caption: "Ike's Garden — Botanical Micro-Series Cinematography",
+              },
+              {
+                src: '/assets/film-poster-3.jpg',
+                fallback: 'https://placehold.co/960x600/3C0409/FBF7EE?text=Character+Consistency+Matrix',
+                caption: 'Multi-Angle Character Consistency & Foley Pipeline',
+              },
+            ],
+          },
+          {
+            id: 'law-office',
+            slot: 'Slot 05 · Corporate Commission',
+            title: 'LAW OFFICE GADING SIMANJUNTAK',
+            client: 'GSA Law Office (Law Office Gading Simanjuntak)',
+            description:
+              'Comprehensive corporate visual identity commission designed to project institutional authority, clarity, and trust across executive firm profiles, legal publication covers, and official correspondence.',
+            tools: 'Photoshop, Illustrator, Print Prepress',
+            output: 'Complete Brand Identity & Print Stationery Suite',
+            deliverables: [
+              'Corporate visual identity & restrained typographic system',
+              'Executive firm profile layouts & legal publication book covers',
+              'Official legal letterheads, folders, envelopes & business cards',
+              'Event documentation layouts & cohesive social media grids',
+            ],
+            gallery: [
+              {
+                src: '/assets/law-office-2.jpg',
+                fallback: 'https://placehold.co/960x600/7C0B16/FBF7EE?text=Law+Office+Firm+Profile+System',
+                caption: 'GSA Law Office — Executive Firm Profile Layout',
+              },
+              {
+                src: '/assets/law-office-1.jpg',
+                fallback: 'https://placehold.co/960x600/4F060D/F5D6B3?text=Official+Legal+Stationery+Suite',
+                caption: 'Official Legal Correspondence & Stationery Suite',
+              },
+              {
+                src: '/assets/law-office-3.jpg',
+                fallback: 'https://placehold.co/960x600/3C0409/FBF7EE?text=Corporate+Identity+Collateral',
+                caption: 'Client Presentation Folders & 2D/3D Mockup Collateral',
+              },
+            ],
+          },
+          {
+            id: 'jar-saroka',
+            slot: 'Slot 06 · Packaging & Retail Visuals',
+            title: 'JAR LABEL DESIGN & SAROKA',
+            client: 'Saroka (Household & Homeware Store) & Artisan Packaging',
+            description:
+              'Commercial packaging architecture and 3D podium showcase pairing retail visual identity for Saroka household & homeware store with a cohesive multi-variant jar label packaging system.',
+            tools: 'Photoshop, Illustrator, 3D Podium Staging',
+            output: 'Print-Ready Die-Cut Labels & Retail Visual Assets',
+            deliverables: [
+              '3D studio podium product packaging visualizations',
+              '8-SKU circular jar lid & wrap-around side label system',
+              'Saroka household & homeware retail display visuals',
+              'Color-coded flavor/product tiering for shelf legibility',
+            ],
+            gallery: [
+              {
+                src: '/assets/saroka-podium.jpg',
+                fallback: 'https://placehold.co/960x600/7C0B16/FBF7EE?text=3D+Podium+Jar+Packaging+Showcase',
+                caption: '3D Cylindrical Studio Podium Packaging Hero',
+              },
+              {
+                src: '/assets/saroka-banner.jpg',
+                fallback: 'https://placehold.co/960x600/5E0710/F5D6B3?text=Saroka+Household+%26+Homeware+Retail',
+                caption: 'Saroka — Household & Homeware Store Retail Campaign',
+              },
+              {
+                src: '/assets/saroka-label-1.jpg',
+                fallback: 'https://placehold.co/960x600/6B1D14/FBF7EE?text=Multi-SKU+Die-Cut+Jar+Labels',
+                caption: 'Cohesive Circular Lid Label Variant System',
+              },
+            ],
+          },
+          {
+            id: 'brand-profile',
+            slot: 'Slot 07 · Editorial Brand Books',
+            title: 'BRAND PROFILE BOOK DESIGN',
+            client: 'Corporate & Lifestyle Brands',
+            description:
+              'Multi-page editorial brand profile books combining disciplined Swiss-inspired grid layouts, generous negative space, and tactile print specifications.',
+            tools: 'Editorial Layout, Photoshop, Print Prepress',
+            output: 'Multi-Page Spread Masters & Interactive PDF',
+            deliverables: [
+              'Open multi-page editorial book spread architecture',
+              'Brand story, typography, and color specification chapters',
+              'Curated photography curation & caption systems',
+              'Press-ready CMYK export with saddle/perfect-bind margins',
+            ],
+            gallery: [
+              {
+                src: '/assets/brand-book-1.jpg',
+                fallback: 'https://placehold.co/960x600/F2EAE0/7C0B16?text=Brand+Profile+Book+Spread+01',
+                caption: 'Corporate Overview & Brand Philosophy Spread',
+              },
+              {
+                src: '/assets/brand-book-2.jpg',
+                fallback: 'https://placehold.co/960x600/FFFDF8/7C0B16?text=Brand+Profile+Book+Spread+02',
+                caption: 'Visual Grid & Logo Clearance Guidelines Spread',
+              },
+              {
+                src: '/assets/brand-book-3.jpg',
+                fallback: 'https://placehold.co/960x600/E8DDCC/4F060D?text=Brand+Profile+Book+Spread+03',
+                caption: 'Color System & Application Showcase Spread',
+              },
+              {
+                src: '/assets/brand-book-4.jpg',
+                fallback: 'https://placehold.co/960x600/EBD9C3/5E0710?text=Brand+Profile+Print+Edition',
+                caption: 'Hardbound Packaging & Print Finishing Details',
+              },
+            ],
+          },
+          {
+            id: 'vector-umkm',
+            slot: 'Slot 09 · Vector Craft & Apparel Production',
+            title: 'VECTOR ART & UMKM APPAREL',
+            client: 'UMKM Apparel & Streetwear Labels',
+            description:
+              'Precision vector illustration paired with 8K print-ready front and back jersey & t-shirt production files calibrated accurately for A3 and A4 commercial garment printing.',
+            tools: 'Illustrator, Photoshop, 8K Print Calibration',
+            output: '8K Transparent PNG / Vector (Calibrated A3 & A4)',
+            deliverables: [
+              '3-panel high-contrast vector illustration showcase',
+              'Calibrated A4 front-chest jersey & streetwear placements',
+              'Calibrated A3 full-back graphic layouts at 8K resolution',
+              'DTF, screen-print, and sublimation color separation checks',
+            ],
+            gallery: [
+              {
+                src: '/assets/umkm-vector-1.jpg',
+                fallback: 'https://placehold.co/960x600/240407/F5D6B3?text=Precision+Vector+Illustration',
+                caption: 'High-Contrast Vector Character & Automotive Linework',
+              },
+              {
+                src: '/assets/umkm-jersey-front.jpg',
+                fallback: 'https://placehold.co/960x600/4F060D/FBF7EE?text=UMKM+Apparel+Front+A4+Mockup',
+                caption: 'UMKM Apparel — Front Jersey Layout (Calibrated A4)',
+              },
+              {
+                src: '/assets/umkm-apparel-back.jpg',
+                fallback: 'https://placehold.co/960x600/6B0912/F5D6B3?text=UMKM+Apparel+Back+A3+8K+Mockup',
+                caption: 'UMKM Apparel — Back T-Shirt Master (Calibrated A3 8K)',
+              },
+            ],
+          },
+          {
+            id: 'promotional',
+            slot: 'Slot 10 · Digital Marketing & Launches',
+            title: 'PROMOTIONAL CONTENT DESIGN',
+            client: 'E-Commerce & Consumer Hardware Launches',
+            description:
+              'High-impact mobile-first promotional visuals and synchronized multi-screen campaign decks designed to elevate product launches across social feeds and e-commerce storefronts.',
+            tools: 'Photoshop, Canva, Campaign Art Direction',
+            output: '9:16 Story, 4:5 Feed & Marketplace Hero Assets',
+            deliverables: [
+              'Angled multi-smartphone launch showcase screens',
+              'High-contrast product lighting & promotional typography',
+              'Consistent campaign art direction across 5+ ad placements',
+              'Conversion-oriented visual hierarchy for mobile viewers',
+            ],
+            gallery: [
+              {
+                src: '/assets/promo-3.jpg',
+                fallback: 'https://placehold.co/960x600/7C0B16/FBF7EE?text=Featured+Mobile+Launch+Campaign',
+                caption: 'Primary Mobile Product Launch Hero Visual',
+              },
+              {
+                src: '/assets/promo-2.jpg',
+                fallback: 'https://placehold.co/960x600/5E0710/F5D6B3?text=E-Commerce+Feed+Spotlight',
+                caption: 'E-Commerce Feed Feature Breakdown Card',
+              },
+              {
+                src: '/assets/promo-4.jpg',
+                fallback: 'https://placehold.co/960x600/4F060D/FBF7EE?text=Social+Carousel+Campaign',
+                caption: 'Product Specification Carousel Panel',
+              },
+              {
+                src: '/assets/promo-5.jpg',
+                fallback: 'https://placehold.co/960x600/3D060B/F5D6B3?text=Mobile+Story+Launch+Frame',
+                caption: 'Vertical 9:16 Social Story Launch Asset',
+              },
+            ],
+          },
+        ];
+
+        // ===================================================================
+        // 2. HYDRATE CONTACT, SOCIAL & TOOL BACKLINKS FROM PORTFOLIO_CONFIG
+        // ===================================================================
+        function setHref(id, url) {
+          const el = document.getElementById(id);
+          if (el && url) el.href = url;
+        }
+        function setText(id, val) {
+          const el = document.getElementById(id);
+          if (el && val) el.textContent = val;
+        }
+
+        setText('contactEmailDisplay', PORTFOLIO_CONFIG.email);
+        setText('toastEmailText', PORTFOLIO_CONFIG.email);
+        setText('introEmailText', PORTFOLIO_CONFIG.email);
+        setText('introPhoneText', PORTFOLIO_CONFIG.phone);
+        setHref('introEmailLink', 'mailto:' + PORTFOLIO_CONFIG.email);
+        setHref('introPhoneLink', PORTFOLIO_CONFIG.phoneHref);
+
+        setHref('introSocialInstagram', PORTFOLIO_CONFIG.socials.instagram);
+        setHref('introSocialTiktok', PORTFOLIO_CONFIG.socials.tiktok);
+        setHref('introSocialLinkedin', PORTFOLIO_CONFIG.socials.linkedin);
+        setHref('socialYoutube', PORTFOLIO_CONFIG.socials.youtube);
+        setHref('socialInstagram', PORTFOLIO_CONFIG.socials.instagram);
+        setHref('socialBehance', PORTFOLIO_CONFIG.socials.behance);
+
+        setHref('toolLinkPhotoshop', PORTFOLIO_CONFIG.toolBacklinks.photoshop);
+        setHref('toolLinkIllustrator', PORTFOLIO_CONFIG.toolBacklinks.illustrator);
+        setHref('toolLinkCanva', PORTFOLIO_CONFIG.toolBacklinks.canva);
+        setHref('toolLinkGoogleFlow', PORTFOLIO_CONFIG.toolBacklinks.googleFlow);
+
+        // ===================================================================
+        // 3. INTERACTIVE "VIEW FULL EXPERIENCE" MODAL WITH DISCIPLINE FILTERS
+        // ===================================================================
+        const expModal = document.getElementById('experienceModal');
+        const expModalCard = document.getElementById('experienceModalCard');
+        const openFullExpBtn = document.getElementById('openFullExperienceBtn');
+        const expModalCloseBtn = document.getElementById('expModalCloseBtn');
+        const expTimelineList = document.getElementById('expTimelineList');
+        const printResumeBtn = document.getElementById('printResumeBtn');
+
+        let activeExpFilter = 'all';
+
+        function renderExperienceTimeline(filter) {
+          if (!expTimelineList) return;
+          activeExpFilter = filter;
+
+          const items =
+            filter === 'all'
+              ? experienceData
+              : experienceData.filter(function (item) {
+                  return item.category === filter;
+                });
+
+          expTimelineList.innerHTML =
+            '<div aria-hidden="true" class="absolute left-0 top-2 bottom-2 w-[2.5px] bg-[#7C0B16]"></div>';
+
+          items.forEach(function (item) {
+            const wrapper = document.createElement('div');
+            wrapper.className = 'relative rounded-xl border border-[#7C0B16]/14 bg-[#FFFDF8] p-4 sm:p-5 shadow-sm';
+
+            const highlightsHtml = item.highlights
+              .map(function (h) {
+                return (
+                  '<li class="flex items-start gap-2">' +
+                  '<span class="mt-1.5 h-1.5 w-1.5 rounded-full bg-[#7C0B16] shrink-0" aria-hidden="true"></span>' +
+                  '<span>' +
+                  h +
+                  '</span>' +
+                  '</li>'
+                );
+              })
+              .join('');
+
+            wrapper.innerHTML =
+              '<span aria-hidden="true" class="absolute -left-[35px] top-5 h-3.5 w-3.5 rounded-full bg-[#7C0B16] ring-4 ring-[#FBF7EE]"></span>' +
+              '<div class="flex flex-wrap items-baseline justify-between gap-2">' +
+              '<div>' +
+              '<h3 class="text-sm sm:text-base font-bold text-[#7C0B16]">' +
+              item.role +
+              '</h3>' +
+              '<p class="text-xs font-semibold text-[#524340]">' +
+              item.organization +
+              '</p>' +
+              '</div>' +
+              '<span class="text-xs font-bold uppercase tracking-[0.14em] text-[#7C0B16] tabular-nums">' +
+              item.period +
+              '</span>' +
+              '</div>' +
+              '<p class="mt-2.5 text-xs sm:text-[13px] leading-relaxed text-[#241B1A]">' +
+              item.summary +
+              '</p>' +
+              '<ul class="mt-3 space-y-1.5 text-xs text-[#453835]">' +
+              highlightsHtml +
+              '</ul>' +
+              '<div class="mt-3.5 pt-3 border-t border-[#7C0B16]/10 flex justify-end">' +
+              '<a href="' +
+              item.linkedSection +
+              '" data-exp-jump class="inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-[0.16em] text-[#7C0B16] hover:underline">' +
+              '<span>' +
+              item.linkedLabel +
+              '</span>' +
+              '<span aria-hidden="true">&rarr;</span>' +
+              '</a>' +
+              '</div>';
+
+            expTimelineList.appendChild(wrapper);
+          });
+
+          // Close modal automatically when jumping to a linked project section
+          expTimelineList.querySelectorAll('[data-exp-jump]').forEach(function (link) {
+            link.addEventListener('click', function () {
+              closeExperienceModal();
+            });
+          });
+
+          // Update filter button active styling
+          document.querySelectorAll('.exp-filter-btn').forEach(function (btn) {
+            const isSelected = btn.getAttribute('data-exp-filter') === filter;
+            btn.className =
+              'exp-filter-btn rounded-lg px-3.5 py-1.5 text-xs font-semibold uppercase tracking-[0.12em] transition-colors cursor-pointer whitespace-nowrap ' +
+              (isSelected
+                ? 'bg-[#7C0B16] text-[#FBF7EE]'
+                : 'text-[#524340] hover:text-[#7C0B16]');
+          });
+        }
+
+        function openExperienceModal() {
+          if (!expModal || !expModalCard) return;
+          renderExperienceTimeline(activeExpFilter);
+          expModal.classList.remove('hidden');
+          expModal.classList.add('flex');
+          document.body.style.overflow = 'hidden';
+
+          requestAnimationFrame(function () {
+            expModal.classList.remove('opacity-0');
+            expModalCard.classList.remove('scale-95', 'opacity-0');
+          });
+
+          if (expModalCloseBtn) expModalCloseBtn.focus();
+        }
+
+        function closeExperienceModal() {
+          if (!expModal || !expModalCard || expModal.classList.contains('hidden')) return;
+          expModal.classList.add('opacity-0');
+          expModalCard.classList.add('scale-95', 'opacity-0');
+
+          setTimeout(function () {
+            expModal.classList.add('hidden');
+            expModal.classList.remove('flex');
+            document.body.style.overflow = '';
+            if (openFullExpBtn) openFullExpBtn.focus();
+          }, 190);
+        }
+
+        if (openFullExpBtn) openFullExpBtn.addEventListener('click', openExperienceModal);
+        if (expModalCloseBtn) expModalCloseBtn.addEventListener('click', closeExperienceModal);
+        if (expModal) {
+          expModal.addEventListener('click', function (ev) {
+            if (ev.target === expModal) closeExperienceModal();
+          });
+        }
+        document.querySelectorAll('.exp-filter-btn').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            renderExperienceTimeline(btn.getAttribute('data-exp-filter') || 'all');
+          });
+        });
+        if (printResumeBtn) {
+          printResumeBtn.addEventListener('click', function () {
+            window.print();
+          });
+        }
+
+        // ===================================================================
+        // 4. INTERACTIVE AI FILMMAKING LOCAL MP4 PLAYER & TABS
+        // ===================================================================
+        const filmTabsContainer = document.getElementById('filmTabsContainer');
+        const aiFilmVideo = document.getElementById('aiFilmVideo');
+        const aiFilmSource = document.getElementById('aiFilmSource');
+        const aiFilmFallbackOverlay = document.getElementById('aiFilmFallbackOverlay');
+        const aiFilmFallbackPoster = document.getElementById('aiFilmFallbackPoster');
+        const aiFilmFallbackTitle = document.getElementById('aiFilmFallbackTitle');
+        const aiFilmFallbackPath = document.getElementById('aiFilmFallbackPath');
+        const activeFilmFormat = document.getElementById('activeFilmFormat');
+        const activeFilmPipeline = document.getElementById('activeFilmPipeline');
+        const activeFilmTitle = document.getElementById('activeFilmTitle');
+        const activeFilmSummary = document.getElementById('activeFilmSummary');
+        const activeFilmSpecA = document.getElementById('activeFilmSpecA');
+        const activeFilmSpecB = document.getElementById('activeFilmSpecB');
+
+        let currentFilmIndex = 0;
+
+        function showFilmFallback() {
+          if (aiFilmFallbackOverlay) {
+            aiFilmFallbackOverlay.classList.remove('hidden');
+          }
+        }
+
+        function hideFilmFallback() {
+          if (aiFilmFallbackOverlay) {
+            aiFilmFallbackOverlay.classList.add('hidden');
+          }
+        }
+
+        if (aiFilmSource) {
+          aiFilmSource.addEventListener('error', showFilmFallback);
+        }
+        if (aiFilmVideo) {
+          aiFilmVideo.addEventListener('error', showFilmFallback);
+          aiFilmVideo.addEventListener('loadedmetadata', hideFilmFallback);
+          aiFilmVideo.addEventListener('canplay', hideFilmFallback);
+        }
+
+        function renderFilmTabs() {
+          if (!filmTabsContainer) return;
+          filmTabsContainer.innerHTML = '';
+
+          filmsData.forEach(function (film, idx) {
+            const isActive = idx === currentFilmIndex;
+            const btn = document.createElement('button');
+            btn.type = 'button';
+            btn.setAttribute('role', 'tab');
+            btn.setAttribute('aria-selected', String(isActive));
+            btn.className = [
+              'w-full text-left rounded-xl p-3.5 sm:p-4 border transition-all cursor-pointer flex items-start gap-3.5',
+              isActive
+                ? 'bg-[#54070B] border-[#F5D6B3]/65 shadow-lg shadow-black/35'
+                : 'bg-[#280305]/65 border-[#FAF3E8]/12 hover:border-[#FAF3E8]/30 hover:bg-[#3E0508]',
+            ].join(' ');
+
+            btn.innerHTML =
+              '<span class="font-display text-2xl leading-none tabular-nums ' +
+              (isActive ? 'text-[#F5D6B3]' : 'text-[#D8B4AC]') +
+              '">' +
+              film.index +
+              '</span>' +
+              '<span class="min-w-0 flex-1">' +
+              '<span class="block text-xs sm:text-[13px] font-semibold leading-snug ' +
+              (isActive ? 'text-[#FAF3E8]' : 'text-[#F0DCD6]') +
+              '">' +
+              film.title +
+              '</span>' +
+              '<span class="mt-1 block text-[10px] uppercase tracking-[0.16em] ' +
+              (isActive ? 'text-[#F5D6B3]' : 'text-[#D8B4AC]') +
+              '">' +
+              film.duration +
+              '</span>' +
+              '</span>';
+
+            btn.addEventListener('click', function () {
+              selectFilm(idx);
+            });
+
+            filmTabsContainer.appendChild(btn);
+          });
+        }
+
+        function selectFilm(idx) {
+          const film = filmsData[idx];
+          if (!film) return;
+          currentFilmIndex = idx;
+
+          hideFilmFallback();
+
+          if (aiFilmFallbackTitle) aiFilmFallbackTitle.textContent = film.title;
+          if (aiFilmFallbackPath) aiFilmFallbackPath.textContent = film.videoUrl;
+          if (aiFilmFallbackPoster) {
+            delete aiFilmFallbackPoster.dataset.fb;
+            aiFilmFallbackPoster.onerror = function () {
+              if (!this.dataset.fb) {
+                this.dataset.fb = '1';
+                this.src = film.posterFallback;
+              }
+            };
+            aiFilmFallbackPoster.src = film.posterUrl;
+            aiFilmFallbackPoster.alt = film.title + ' preview poster';
+          }
+
+          if (aiFilmVideo && aiFilmSource) {
+            aiFilmVideo.pause();
+            aiFilmVideo.poster = film.posterUrl;
+            aiFilmVideo.setAttribute('aria-label', film.title);
+            aiFilmSource.src = film.videoUrl;
+            aiFilmVideo.load();
+          }
+
+          if (activeFilmFormat) activeFilmFormat.textContent = film.shortLabel;
+          if (activeFilmPipeline) activeFilmPipeline.textContent = film.pipeline;
+          if (activeFilmTitle) activeFilmTitle.textContent = film.title;
+          if (activeFilmSummary) activeFilmSummary.textContent = film.summary;
+          if (activeFilmSpecA) activeFilmSpecA.textContent = film.specA;
+          if (activeFilmSpecB) activeFilmSpecB.textContent = film.specB;
+
+          renderFilmTabs();
+        }
+
+        selectFilm(0);
+
+        // ===================================================================
+        // 5. INTERACTIVE PROJECT LIGHTBOX MODAL
+        // ===================================================================
+        const modal = document.getElementById('projectModal');
+        const modalCard = document.getElementById('projectModalCard');
+        const modalCloseBtn = document.getElementById('modalCloseBtn');
+        const modalPrevBtn = document.getElementById('modalPrevBtn');
+        const modalNextBtn = document.getElementById('modalNextBtn');
+        const modalMeta = document.getElementById('modalMeta');
+        const modalTitle = document.getElementById('modalTitle');
+        const modalMainImage = document.getElementById('modalMainImage');
+        const modalImageCaption = document.getElementById('modalImageCaption');
+        const modalThumbnails = document.getElementById('modalThumbnails');
+        const modalClient = document.getElementById('modalClient');
+        const modalDescription = document.getElementById('modalDescription');
+        const modalDeliverables = document.getElementById('modalDeliverables');
+        const modalTools = document.getElementById('modalTools');
+        const modalOutput = document.getElementById('modalOutput');
+
+        let activeProjectIdx = 0;
+        let lastFocusedTrigger = null;
+
+        function setModalMainImage(item) {
+          if (!modalMainImage || !item) return;
+          delete modalMainImage.dataset.fb;
+          modalMainImage.style.opacity = '1';
+          modalMainImage.onerror = function () {
+            if (!this.dataset.fb) {
+              this.dataset.fb = '1';
+              this.src = item.fallback;
+            } else {
+              this.style.opacity = '0';
+            }
+          };
+          modalMainImage.src = item.src;
+          modalMainImage.alt = item.caption;
+          if (modalImageCaption) modalImageCaption.textContent = item.caption;
+        }
+
+        function populateModal(projectIdx) {
+          const project = projectsData[projectIdx];
+          if (!project) return;
+          activeProjectIdx = projectIdx;
+
+          if (modalMeta) modalMeta.textContent = project.slot;
+          if (modalTitle) modalTitle.textContent = project.title;
+          if (modalClient) modalClient.textContent = project.client;
+          if (modalDescription) modalDescription.textContent = project.description;
+          if (modalTools) modalTools.textContent = project.tools;
+          if (modalOutput) modalOutput.textContent = project.output;
+
+          if (modalDeliverables) {
+            modalDeliverables.innerHTML = '';
+            project.deliverables.forEach(function (item) {
+              const li = document.createElement('li');
+              li.className = 'flex items-start gap-2.5';
+              li.innerHTML =
+                '<span class="mt-1.5 h-1.5 w-1.5 rounded-full bg-[#7C0B16] shrink-0" aria-hidden="true"></span>' +
+                '<span>' +
+                item +
+                '</span>';
+              modalDeliverables.appendChild(li);
+            });
+          }
+
+          if (project.gallery && project.gallery.length > 0) {
+            setModalMainImage(project.gallery[0]);
+            if (modalThumbnails) {
+              modalThumbnails.innerHTML = '';
+              project.gallery.forEach(function (imgItem, gIdx) {
+                const thumbBtn = document.createElement('button');
+                thumbBtn.type = 'button';
+                thumbBtn.className =
+                  'aspect-[16/10] rounded-lg overflow-hidden border transition-all cursor-pointer bg-[#3B0509] ' +
+                  (gIdx === 0
+                    ? 'border-[#7C0B16] ring-2 ring-[#7C0B16]/45'
+                    : 'border-[#7C0B16]/18 opacity-75 hover:opacity-100 hover:border-[#7C0B16]/50');
+
+                const thumbImg = document.createElement('img');
+                thumbImg.src = imgItem.src;
+                thumbImg.alt = imgItem.caption;
+                thumbImg.referrerPolicy = 'no-referrer';
+                thumbImg.className = 'w-full h-full object-cover';
+                thumbImg.onerror = function () {
+                  if (!this.dataset.fb) {
+                    this.dataset.fb = '1';
+                    this.src = imgItem.fallback;
+                  } else {
+                    this.style.opacity = '0';
+                  }
+                };
+
+                thumbBtn.appendChild(thumbImg);
+                thumbBtn.addEventListener('click', function () {
+                  setModalMainImage(imgItem);
+                  Array.from(modalThumbnails.children).forEach(function (child, cIdx) {
+                    child.className =
+                      'aspect-[16/10] rounded-lg overflow-hidden border transition-all cursor-pointer bg-[#3B0509] ' +
+                      (cIdx === gIdx
+                        ? 'border-[#7C0B16] ring-2 ring-[#7C0B16]/45'
+                        : 'border-[#7C0B16]/18 opacity-75 hover:opacity-100 hover:border-[#7C0B16]/50');
+                  });
+                });
+
+                modalThumbnails.appendChild(thumbBtn);
+              });
+            }
+          }
+        }
+
+        function openModalById(projectId, triggerEl) {
+          const idx = projectsData.findIndex(function (p) {
+            return p.id === projectId;
+          });
+          if (idx === -1 || !modal || !modalCard) return;
+
+          lastFocusedTrigger = triggerEl || document.activeElement;
+          populateModal(idx);
+
+          modal.classList.remove('hidden');
+          modal.classList.add('flex');
+          document.body.style.overflow = 'hidden';
+
+          requestAnimationFrame(function () {
+            modal.classList.remove('opacity-0');
+            modalCard.classList.remove('scale-95', 'opacity-0');
+          });
+
+          if (modalCloseBtn) modalCloseBtn.focus();
+        }
+
+        function closeModal() {
+          if (!modal || !modalCard || modal.classList.contains('hidden')) return;
+          modal.classList.add('opacity-0');
+          modalCard.classList.add('scale-95', 'opacity-0');
+
+          setTimeout(function () {
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+            document.body.style.overflow = '';
+            if (lastFocusedTrigger && typeof lastFocusedTrigger.focus === 'function') {
+              lastFocusedTrigger.focus();
+            }
+          }, 190);
+        }
+
+        document.querySelectorAll('[data-project-id]').forEach(function (el) {
+          el.addEventListener('click', function () {
+            openModalById(el.getAttribute('data-project-id'), el);
+          });
+          el.addEventListener('keydown', function (ev) {
+            if (ev.key === 'Enter' || ev.key === ' ') {
+              ev.preventDefault();
+              openModalById(el.getAttribute('data-project-id'), el);
+            }
+          });
+        });
+
+        if (modalCloseBtn) modalCloseBtn.addEventListener('click', closeModal);
+        if (modal) {
+          modal.addEventListener('click', function (ev) {
+            if (ev.target === modal) closeModal();
+          });
+        }
+        if (modalPrevBtn) {
+          modalPrevBtn.addEventListener('click', function () {
+            const nextIdx = (activeProjectIdx - 1 + projectsData.length) % projectsData.length;
+            populateModal(nextIdx);
+          });
+        }
+        if (modalNextBtn) {
+          modalNextBtn.addEventListener('click', function () {
+            const nextIdx = (activeProjectIdx + 1) % projectsData.length;
+            populateModal(nextIdx);
+          });
+        }
+
+        document.addEventListener('keydown', function (ev) {
+          if (expModal && !expModal.classList.contains('hidden') && ev.key === 'Escape') {
+            closeExperienceModal();
+            return;
+          }
+          if (!modal || modal.classList.contains('hidden')) return;
+          if (ev.key === 'Escape') {
+            closeModal();
+          } else if (ev.key === 'ArrowRight') {
+            populateModal((activeProjectIdx + 1) % projectsData.length);
+          } else if (ev.key === 'ArrowLeft') {
+            populateModal((activeProjectIdx - 1 + projectsData.length) % projectsData.length);
+          }
+        });
+
+        // ===================================================================
+        // 6. ONE-CLICK COPY EMAIL WITH TOAST CONFIRMATION
+        // ===================================================================
+        const copyToast = document.getElementById('copyToast');
+        let toastTimer = null;
+
+        function showCopyToast() {
+          if (!copyToast) return;
+          copyToast.classList.remove('opacity-0', 'translate-y-4');
+          copyToast.classList.add('opacity-100', 'translate-y-0');
+
+          if (toastTimer) clearTimeout(toastTimer);
+          toastTimer = setTimeout(function () {
+            copyToast.classList.remove('opacity-100', 'translate-y-0');
+            copyToast.classList.add('opacity-0', 'translate-y-4');
+          }, 2600);
+        }
+
+        function copyEmailToClipboard() {
+          const email = PORTFOLIO_CONFIG.email;
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard
+              .writeText(email)
+              .then(showCopyToast)
+              .catch(function () {
+                fallbackCopy(email);
+              });
+          } else {
+            fallbackCopy(email);
+          }
+        }
+
+        function fallbackCopy(text) {
+          const textarea = document.createElement('textarea');
+          textarea.value = text;
+          textarea.setAttribute('readonly', '');
+          textarea.style.position = 'fixed';
+          textarea.style.opacity = '0';
+          document.body.appendChild(textarea);
+          textarea.select();
+          try {
+            document.execCommand('copy');
+          } catch (e) {
+            // Silently ignore if restricted
+          }
+          document.body.removeChild(textarea);
+          showCopyToast();
+        }
+
+        document.querySelectorAll('[data-copy-email]').forEach(function (btn) {
+          btn.addEventListener('click', copyEmailToClipboard);
+        });
+      })();
+    </script>
+  </body>
+</html>
